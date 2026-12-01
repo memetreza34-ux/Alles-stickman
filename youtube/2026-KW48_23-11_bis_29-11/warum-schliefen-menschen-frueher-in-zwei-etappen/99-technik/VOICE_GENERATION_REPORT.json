@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-11-30T17:42:42.291Z",
+  "projectDirectory": "youtube/2026-KW48_23-11_bis_29-11/warum-schliefen-menschen-frueher-in-zwei-etappen",
+  "scriptFile": "01-voice-script/voice-script.txt",
+  "outputAudioFile": "02-audio/voice.wav",
+  "audioFingerprintSha256": "b6a0ffdb57eb8c2c082f841dab0298954f1478e7ddf273aadcb4fbd6a9e6d833",
+  "profile": "stickman-user-clone",
+  "provider": "qwen-mlx",
+  "voice": "stickman-user-clone",
+  "settings": {
+    "rate": "-5%",
+    "tempo": 0.95,
+    "maxPauseSeconds": 0.3,
+    "preStretchMaxPauseSeconds": 0.285,
+    "maxWordsPerChunk": 32,
+    "temperature": 0.7,
+    "refAudio": "channel/audio/reference/user_voice_reference.wav"
+  },
+  "voiceBoostApplied": true,
+  "durationSeconds": 402.721,
+  "estimatedOptimizedSeconds": 359.6,
+  "wordCount": 1184,
+  "wordsPerMinute": 176.4,
+  "targetDurationSeconds": 420,
+  "targetDurationRangeSeconds": [
+    360,
+    420
+  ],
+  "matchesDurationTarget": true
+}

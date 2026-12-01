@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "status": "READY",
+  "chapters": [
+    {
+      "time": "00:00",
+      "title": "Um drei Uhr wach",
+      "startSeconds": 0,
+      "startImage": 1
+    },
+    {
+      "time": "00:09",
+      "title": "Der Mythos der acht Stunden",
+      "startSeconds": 9.78,
+      "startImage": 5
+    },
+    {
+      "time": "00:28",
+      "title": "Lange Winternächte und der erste Schlaf",
+      "startSeconds": 28.56,
+      "startImage": 12
+    },
+    {
+      "time": "00:55",
+      "title": "Die geheimnisvolle Stunde dazwischen",
+      "startSeconds": 55.18,
+      "startImage": 22
+    },
+    {
+      "time": "01:36",
+      "title": "Über 500 verlorene Belege",
+      "startSeconds": 96.68,
+      "startImage": 37
+    },
+    {
+      "time": "02:29",
+      "title": "Der Angriff auf die Dunkelheit",
+      "startSeconds": 149.76,
+      "startImage": 53
+    },
+    {
+      "time": "03:02",
+      "title": "Stechuhr gegen biologische Uhr",
+      "startSeconds": 182.7,
+      "startImage": 63
+    },
+    {
+      "time": "03:30",
+      "title": "Der Beweis aus dem Schlaflabor",
+      "startSeconds": 210.92,
+      "startImage": 73
+    },
+    {
+      "time": "04:26",
+      "title": "Warum dich dieses Erbe bis heute einholt",
+      "startSeconds": 266.44,
+      "startImage": 90
+    },
+    {
+      "time": "05:17",
+      "title": "Warum nicht alle gleich schlafen",
+      "startSeconds": 317.58,
+      "startImage": 104
+    },
+    {
+      "time": "05:45",
+      "title": "Gelassenheit um drei Uhr morgens",
+      "startSeconds": 345.04,
+      "startImage": 112
+    }
+  ]
+}

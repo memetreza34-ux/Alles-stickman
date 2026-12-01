@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "createdAt": "2026-12-01T18:12:53.784Z",
+  "sourceFile": "02-audio/voice.wav",
+  "sourceFingerprintSha256": "b6a0ffdb57eb8c2c082f841dab0298954f1478e7ddf273aadcb4fbd6a9e6d833",
+  "optimizedFile": "99-technik/YOUTUBE_AUDIO_OPTIMIZED.wav",
+  "optimizedFingerprintSha256": "a089817c0e86bcb282679ae303279aad2eba8322b55e0f00ad300cef6e66ed70",
+  "beforeSeconds": 402.721,
+  "afterSeconds": 365.68,
+  "removedSeconds": 37.041,
+  "playbackRate": 1.1,
+  "pitchPreserved": true,
+  "loudnessTargetLufs": -16,
+  "truePeakDbtp": -1.5,
+  "sampleRateHz": 48000,
+  "loudnessMeasurement": {
+    "measured": true,
+    "integratedLufs": -16.47,
+    "truePeakDbtp": -4.5,
+    "passed": true
+  },
+  "userOriginalModified": false,
+  "filter": "silenceremove=start_periods=1:start_duration=0.12:start_threshold=-38dB:start_silence=0.02:stop_periods=-1:stop_duration=0.5:stop_threshold=-35dB:stop_silence=0.3:detection=rms,atempo=1.1,areverse,silenceremove=start_periods=1:start_duration=0.10:start_threshold=-35dB:start_silence=0.05:detection=rms,areverse,loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000",
+  "passed": true
+}

@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "motionPolicy": "gentle-default",
+  "backgroundMusic": false,
+  "motionOverrides": [],
+  "soundEffects": [
+    {
+      "imageNumber": 2,
+      "file": "channel/audio/sfx/tick-tension.wav",
+      "volume": 0.14,
+      "durationSeconds": 0.16
+    },
+    {
+      "imageNumber": 12,
+      "file": "channel/audio/sfx/whoosh-soft.wav",
+      "volume": 0.12,
+      "durationSeconds": 0.8
+    },
+    {
+      "imageNumber": 19,
+      "file": "channel/audio/sfx/bell-reveal.wav",
+      "volume": 0.11,
+      "durationSeconds": 1.4
+    },
+    {
+      "imageNumber": 24,
+      "file": "channel/audio/sfx/sandglass-trickle.wav",
+      "volume": 0.1,
+      "durationSeconds": 2.5
+    },
+    {
+      "imageNumber": 41,
+      "file": "channel/audio/sfx/pop-highlight.wav",
+      "volume": 0.14,
+      "durationSeconds": 0.22
+    },
+    {
+      "imageNumber": 58,
+      "file": "channel/audio/sfx/bell-reveal.wav",
+      "volume": 0.13,
+      "durationSeconds": 1.4
+    },
+    {
+      "imageNumber": 70,
+      "file": "channel/audio/sfx/boom-impact.wav",
+      "volume": 0.14,
+      "durationSeconds": 1.2
+    },
+    {
+      "imageNumber": 79,
+      "file": "channel/audio/sfx/pop-highlight.wav",
+      "volume": 0.14,
+      "durationSeconds": 0.22
+    },
+    {
+      "imageNumber": 91,
+      "file": "channel/audio/sfx/whoosh-fast.wav",
+      "volume": 0.13,
+      "durationSeconds": 0.45
+    },
+    {
+      "imageNumber": 104,
+      "file": "channel/audio/sfx/tick-tension.wav",
+      "volume": 0.14,
+      "durationSeconds": 0.16
+    }
+  ]
+}

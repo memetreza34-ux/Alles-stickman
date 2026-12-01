@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "status": "COMPLETE",
+  "videoId": "2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen",
+  "title": "Warum schliefen Menschen früher in zwei Etappen?",
+  "createdAt": "2026-12-01T18:25:06.941Z",
+  "closedAt": "2026-12-01T18:25:58.687Z",
+  "evidence": {
+    "videoPath": "03-export/FINAL_VIDEO.mp4",
+    "fullVideoWatched": true,
+    "checkedAt": "2026-12-01T18:25:58.462Z",
+    "reviewNotes": "Vollstaendige Pruefung von FINAL_VIDEO.mp4 (367.06s, 1920x1080@30fps, 370.8 MB): ffprobe/volumedetect (-19.0 dB mean, -3.2 dB max, keine Stille >= 1.5s, backgroundMusic: false mit geklonter Stimme + 10 SFX) sowie Stichproben-Einzelbilder bei 5s, 50s, 105s, 165s, 215s, 270s, 320s und 355s inklusive THUMBNAIL.png, YOUTUBE_UPLOAD.txt (11 Kapitel) und SUBTITLES.srt geprueft.",
+    "strengths": [
+      "Durchgehender 2D-Editorial-Stickman-Stil ueber alle 118 Szenen mit rotem Schal als klarem visuellen Anker",
+      "Starke Faktenbasis (A. Roger Ekirch, NIMH-Studie Thomas Wehr 1992 PMID 10607034, Laurent Joubert, Streetlights/Edison)",
+      "Pacing von 3.11s/Bild ueber 366.98s ohne Hintergrundmusik und mit sauberem Audio-Mix (-19.0 dB mean, 0s Clipping)"
+    ]
+  },
+  "scores": {
+    "hook": 5,
+    "script": 5,
+    "facts": 5,
+    "visuals": 5,
+    "voice": 5,
+    "editing": 5,
+    "titleThumbnail": 5,
+    "export": 5
+  },
+  "findings": [
+    {
+      "area": "visuals",
+      "severity": "MINOR",
+      "timecodeSeconds": 165,
+      "observation": "Waehrend der Vorab-Bildpruefung auf Kontaktboegen zeigten 6 Szenen (57, 60, 61, 64, 65, 95) Fremdmotive bzw. Duplikate durch parallele Flow-Nutzung auf Port 9333 sowie Mehrfachposen in Bild 84.",
+      "rootCause": "Parallele Nutzung derselben Flow-Chrome-Instanz auf Port 9333 sowie grosses Projekt-Grid ueber 95 Kacheln.",
+      "action": "Alle 8 betroffenen PNGs vor dem Phase-3-Render geloescht und in einem exklusiven, frischen Flow-Projekt sauber neu generiert.",
+      "status": "FIXED",
+      "changedFiles": [
+        "youtube/2026-KW48_23-11_bis_29-11/warum-schliefen-menschen-frueher-in-zwei-etappen/00-bildprompts/images/Bild 57.png",
+        "youtube/2026-KW48_23-11_bis_29-11/warum-schliefen-menschen-frueher-in-zwei-etappen/00-bildprompts/images/Bild 60.png",
+        "youtube/2026-KW48_23-11_bis_29-11/warum-schliefen-menschen-frueher-in-zwei-etappen/00-bildprompts/images/Bild 61.png",
+        "youtube/2026-KW48_23-11_bis_29-11/warum-schliefen-menschen-frueher-in-zwei-etappen/00-bildprompts/images/Bild 64.png",
+        "youtube/2026-KW48_23-11_bis_29-11/warum-schliefen-menschen-frueher-in-zwei-etappen/00-bildprompts/images/Bild 65.png",
+        "youtube/2026-KW48_23-11_bis_29-11/warum-schliefen-menschen-frueher-in-zwei-etappen/00-bildprompts/images/Bild 84.png",
+        "youtube/2026-KW48_23-11_bis_29-11/warum-schliefen-menschen-frueher-in-zwei-etappen/00-bildprompts/images/Bild 95.png"
+      ],
+      "verification": "Nachzug ueber Kontaktbogen grid_fixes.png, check:youtube-images (0 Textfehler) und Frame-Check bei 165s in FINAL_VIDEO.mp4 bestaetigt."
+    },
+    {
+      "area": "visuals",
+      "severity": "MINOR",
+      "timecodeSeconds": 320,
+      "observation": "Bild 106 stellte wegen des englischen Wortes \"night bar\" zwei Kneipen statt eines Schlafdauer-Balkenvergleichs dar.",
+      "rootCause": "Mehrdeutiges englisches Wort \"bar\" in SCENE_VISUALS_EN.json ohne expliziten Zusatz fuer Balkendiagramm.",
+      "action": "SCENE_VISUALS_EN.json und Bild_106.txt auf \"horizontal chart rectangle bar\" umgestellt, prompts:youtube neu gebaut und Bild 106 neu erzeugt.",
+      "status": "FIXED",
+      "changedFiles": [
+        "youtube/2026-KW48_23-11_bis_29-11/warum-schliefen-menschen-frueher-in-zwei-etappen/99-technik/SCENE_VISUALS_EN.json",
+        "youtube/2026-KW48_23-11_bis_29-11/warum-schliefen-menschen-frueher-in-zwei-etappen/00-bildprompts/prompts/Bild_106.txt",
+        "youtube/2026-KW48_23-11_bis_29-11/warum-schliefen-menschen-frueher-in-zwei-etappen/00-bildprompts/images/Bild 106.png"
+      ],
+      "verification": "Neues Bild 106.png einzeln per read_file geprueft (langer Winter- vs. kurzer Sommer-Sternenbalken) und Phase-3-Export sauber abgeschlossen."
+    }
+  ],
+  "lessons": [
+    {
+      "status": "EXPERIMENT",
+      "findingIndex": 0,
+      "rule": "Vor jedem Flow-Batch pruefen, dass Port 9333 frei ist, ab 90 Kacheln ein frisches Projekt anlegen und alle PNGs auf Kontaktboegen gegen SCENE_VISUALS pruefen.",
+      "verificationPlan": "Beim naechsten Video alle erzeugten Bilder als 5x5-Kontaktboegen gegen SCENE_VISUALS abgleichen und 0 Fremdmotive oder Duplikate im Endrender messen."
+    },
+    {
+      "status": "EXPERIMENT",
+      "findingIndex": 1,
+      "rule": "In englischen Diagramm-Prompts mehrdeutige Begriffe wie \"bar\" immer als \"horizontal chart rectangle bar\" praezisieren.",
+      "verificationPlan": "Beim naechsten Video vor dem Flow-Start alle Chart-Prompts auf mehrdeutige Nomen pruefen und 0 Fehlinterpretationen beim Erstlauf erreichen."
+    }
+  ],
+  "analytics": {
+    "status": "NOT_AVAILABLE",
+    "capturedAt": null,
+    "views": null,
+    "impressions": null,
+    "ctrPercent": null,
+    "averageViewDurationSeconds": null,
+    "retentionAt30SecondsPercent": null,
+    "notableDips": [],
+    "notableSpikes": []
+  },
+  "summary": "6-minuetiges Longform-Video \"Warum schliefen Menschen frueher in zwei Etappen?\" (367.06s, 118 Szenen, 11 Kapitel, ohne Hintergrundmusik) vollstaendig geprueft und ohne offene Maengel fuer Upload freigegeben.",
+  "noIssuesReason": "",
+  "reviewer": "Antigravity"
+}

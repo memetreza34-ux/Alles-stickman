@@ -1,0 +1,2742 @@
+{
+  "plan": {
+    "schemaVersion": 1,
+    "createdAt": "2026-12-01T18:12:54.420Z",
+    "fps": 30,
+    "width": 1920,
+    "height": 1080,
+    "audioDurationSeconds": 365.68,
+    "endHoldSeconds": 1.3,
+    "durationSeconds": 366.98,
+    "audioFile": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/audio/YOUTUBE_AUDIO_OPTIMIZED.wav",
+    "images": [
+      {
+        "imageNumber": 1,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 01.png",
+        "startSeconds": 0,
+        "endSeconds": 2.46,
+        "durationSeconds": 2.46,
+        "visualPurpose": "Die Hauptfigur schläft abends ruhig im modernen Bett ein und streckt sich morgens am Wecker",
+        "topicAnchor": "Um drei Uhr wach",
+        "visualForm": "medium (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1,
+          "scaleTo": 1.08,
+          "originX": 50,
+          "originY": 45
+        },
+        "overlay": {
+          "text": "8 Stunden am Stück",
+          "style": "caption",
+          "position": "top",
+          "delaySeconds": 0.25
+        }
+      },
+      {
+        "imageNumber": 2,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 02.png",
+        "startSeconds": 2.46,
+        "endSeconds": 4.32,
+        "durationSeconds": 1.86,
+        "visualPurpose": "Hauptfigur liegt um drei Uhr hellwach im Dunkeln",
+        "topicAnchor": "Um drei Uhr wach",
+        "visualForm": "close-up (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.08,
+          "scaleTo": 1,
+          "originX": 50,
+          "originY": 50
+        },
+        "overlay": {
+          "text": "3:00 Uhr nachts",
+          "style": "caption",
+          "position": "top",
+          "delaySeconds": 0.25
+        }
+      },
+      {
+        "imageNumber": 3,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 03.png",
+        "startSeconds": 4.32,
+        "endSeconds": 6.56,
+        "durationSeconds": 2.24,
+        "visualPurpose": "Hauptfigur sitzt besorgt auf der Bettkante",
+        "topicAnchor": "Um drei Uhr wach",
+        "visualForm": "close-up (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.03,
+          "scaleTo": 1.1,
+          "originX": 32,
+          "originY": 45
+        },
+        "overlay": {
+          "text": "Schlafstörung?",
+          "style": "label",
+          "position": "top",
+          "delaySeconds": 0.25
+        }
+      },
+      {
+        "imageNumber": 4,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 04.png",
+        "startSeconds": 6.56,
+        "endSeconds": 9.78,
+        "durationSeconds": 3.22,
+        "visualPurpose": "Zweigeteilter Zeitbalken symbolisiert zwei Schlafphasen",
+        "topicAnchor": "Um drei Uhr wach",
+        "visualForm": "split (Editorial-Stickman)",
+        "motion": {
+          "xFrom": -36,
+          "xTo": 36,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.06,
+          "scaleTo": 1.06,
+          "originX": 50,
+          "originY": 50
+        },
+        "overlay": {
+          "text": "Zwei Schlaf-Etappen",
+          "style": "card",
+          "position": "center",
+          "delaySeconds": 0.25
+        }
+      },
+      {
+        "imageNumber": 5,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 05.png",
+        "startSeconds": 9.78,
+        "endSeconds": 11.94,
+        "durationSeconds": 2.16,
+        "visualPurpose": "Moderne Gesundheitsgrafik mit Acht-Stunden-Uhr",
+        "topicAnchor": "Der Mythos der acht Stunden",
+        "visualForm": "medium (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.03,
+          "scaleTo": 1.1,
+          "originX": 68,
+          "originY": 45
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 6,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 06.png",
+        "startSeconds": 11.94,
+        "endSeconds": 14.86,
+        "durationSeconds": 2.92,
+        "visualPurpose": "Strichfigur zeigt auf durchgehende blaue Linie",
+        "topicAnchor": "Der Mythos der acht Stunden",
+        "visualForm": "medium (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1,
+          "scaleTo": 1.08,
+          "originX": 50,
+          "originY": 45
+        },
+        "overlay": {
+          "text": "8 Stunden Regel",
+          "style": "label",
+          "position": "top",
+          "delaySeconds": 0.25
+        }
+      },
+      {
+        "imageNumber": 7,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 07.png",
+        "startSeconds": 14.86,
+        "endSeconds": 18.58,
+        "durationSeconds": 3.72,
+        "visualPurpose": "Erschöpfte Strichfigur blickt im Dunkeln aufs Handy und trinkt später Kaffee",
+        "topicAnchor": "Der Mythos der acht Stunden",
+        "visualForm": "close-up (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.08,
+          "scaleTo": 1,
+          "originX": 50,
+          "originY": 50
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 8,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 08.png",
+        "startSeconds": 18.58,
+        "endSeconds": 21.24,
+        "durationSeconds": 2.66,
+        "visualPurpose": "Fabrik-Silhouetten und Stechuhren erscheinen",
+        "topicAnchor": "Der Mythos der acht Stunden",
+        "visualForm": "wide (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.03,
+          "scaleTo": 1.1,
+          "originX": 32,
+          "originY": 45
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 9,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 09.png",
+        "startSeconds": 21.24,
+        "endSeconds": 22.76,
+        "durationSeconds": 1.52,
+        "visualPurpose": "Zeitreise durch antike und mittelalterliche Dörfer",
+        "topicAnchor": "Der Mythos der acht Stunden",
+        "visualForm": "wide (Editorial-Stickman)",
+        "motion": {
+          "xFrom": -36,
+          "xTo": 36,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.06,
+          "scaleTo": 1.06,
+          "originX": 50,
+          "originY": 50
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 10,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 10.png",
+        "startSeconds": 22.76,
+        "endSeconds": 25.74,
+        "durationSeconds": 2.98,
+        "visualPurpose": "Die Sonne sinkt hinter bewaldeten Hügeln",
+        "topicAnchor": "Der Mythos der acht Stunden",
+        "visualForm": "wide (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.03,
+          "scaleTo": 1.1,
+          "originX": 68,
+          "originY": 45
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 11,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 11.png",
+        "startSeconds": 25.74,
+        "endSeconds": 28.56,
+        "durationSeconds": 2.82,
+        "visualPurpose": "Ein Dorf versinkt in tiefer, ruhiger Dunkelheit",
+        "topicAnchor": "Der Mythos der acht Stunden",
+        "visualForm": "top-down (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1,
+          "scaleTo": 1.08,
+          "originX": 50,
+          "originY": 45
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 12,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 12.png",
+        "startSeconds": 28.56,
+        "endSeconds": 31.5,
+        "durationSeconds": 2.94,
+        "visualPurpose": "Hauptfigur in historischer Tunika vor Holzhütte",
+        "topicAnchor": "Lange Winternächte und der erste Schlaf",
+        "visualForm": "medium (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.08,
+          "scaleTo": 1,
+          "originX": 50,
+          "originY": 50
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 13,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 13.png",
+        "startSeconds": 31.5,
+        "endSeconds": 34,
+        "durationSeconds": 2.5,
+        "visualPurpose": "Dichter früher Abendhimmel ohne Straßenlicht",
+        "topicAnchor": "Lange Winternächte und der erste Schlaf",
+        "visualForm": "wide (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.03,
+          "scaleTo": 1.1,
+          "originX": 32,
+          "originY": 45
+        },
+        "overlay": {
+          "text": "16:00 Uhr: Dunkel",
+          "style": "caption",
+          "position": "top",
+          "delaySeconds": 0.25
+        }
+      },
+      {
+        "imageNumber": 14,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 14.png",
+        "startSeconds": 34,
+        "endSeconds": 37.48,
+        "durationSeconds": 3.48,
+        "visualPurpose": "Spärliche einzelne Talgkerze wirft schwaches Licht",
+        "topicAnchor": "Lange Winternächte und der erste Schlaf",
+        "visualForm": "close-up (Editorial-Stickman)",
+        "motion": {
+          "xFrom": -36,
+          "xTo": 36,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.06,
+          "scaleTo": 1.06,
+          "originX": 50,
+          "originY": 50
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 15,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 15.png",
+        "startSeconds": 37.48,
+        "endSeconds": 39.38,
+        "durationSeconds": 1.9,
+        "visualPurpose": "Eine kleine Öllampe geht mit Rauchfaden aus",
+        "topicAnchor": "Lange Winternächte und der erste Schlaf",
+        "visualForm": "close-up (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.03,
+          "scaleTo": 1.1,
+          "originX": 68,
+          "originY": 45
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 16,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 16.png",
+        "startSeconds": 39.38,
+        "endSeconds": 41.9,
+        "durationSeconds": 2.52,
+        "visualPurpose": "Hauptfigur zuckt ratlos die Schultern im Dunkeln",
+        "topicAnchor": "Lange Winternächte und der erste Schlaf",
+        "visualForm": "medium (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1,
+          "scaleTo": 1.08,
+          "originX": 50,
+          "originY": 45
+        },
+        "overlay": {
+          "text": "14 Stunden Nacht",
+          "style": "caption",
+          "position": "top",
+          "delaySeconds": 0.25
+        }
+      },
+      {
+        "imageNumber": 17,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 17.png",
+        "startSeconds": 41.9,
+        "endSeconds": 44.7,
+        "durationSeconds": 2.8,
+        "visualPurpose": "Hauptfigur kriecht früh unter eine dicke Wolldecke",
+        "topicAnchor": "Lange Winternächte und der erste Schlaf",
+        "visualForm": "medium (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.08,
+          "scaleTo": 1,
+          "originX": 50,
+          "originY": 50
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 18,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 18.png",
+        "startSeconds": 44.7,
+        "endSeconds": 47.54,
+        "durationSeconds": 2.84,
+        "visualPurpose": "Friedlicher tiefer Schlaf im ruhigen Holzzimmer",
+        "topicAnchor": "Lange Winternächte und der erste Schlaf",
+        "visualForm": "close-up (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.03,
+          "scaleTo": 1.1,
+          "originX": 32,
+          "originY": 45
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 19,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 19.png",
+        "startSeconds": 47.54,
+        "endSeconds": 50.1,
+        "durationSeconds": 2.56,
+        "visualPurpose": "Erster Schlaf markiert die ruhige erste Nachthälfte",
+        "topicAnchor": "Lange Winternächte und der erste Schlaf",
+        "visualForm": "medium (Editorial-Stickman)",
+        "motion": {
+          "xFrom": -36,
+          "xTo": 36,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.06,
+          "scaleTo": 1.06,
+          "originX": 50,
+          "originY": 50
+        },
+        "overlay": {
+          "text": "Erster Schlaf (~4 Std.)",
+          "style": "card",
+          "position": "center",
+          "delaySeconds": 0.25
+        }
+      },
+      {
+        "imageNumber": 20,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 20.png",
+        "startSeconds": 50.1,
+        "endSeconds": 52.84,
+        "durationSeconds": 2.74,
+        "visualPurpose": "Ruhiger Sternenhimmel dreht sich über dem Dach",
+        "topicAnchor": "Lange Winternächte und der erste Schlaf",
+        "visualForm": "wide (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.03,
+          "scaleTo": 1.1,
+          "originX": 68,
+          "originY": 45
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 21,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 21.png",
+        "startSeconds": 52.84,
+        "endSeconds": 55.18,
+        "durationSeconds": 2.34,
+        "visualPurpose": "Hauptfigur öffnet nachts ruhig die Augen",
+        "topicAnchor": "Lange Winternächte und der erste Schlaf",
+        "visualForm": "close-up (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1,
+          "scaleTo": 1.08,
+          "originX": 50,
+          "originY": 45
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 22,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 22.png",
+        "startSeconds": 55.18,
+        "endSeconds": 57.52,
+        "durationSeconds": 2.34,
+        "visualPurpose": "Kleine Glocke schlägt still Mitternacht im Ort",
+        "topicAnchor": "Die geheimnisvolle Stunde dazwischen",
+        "visualForm": "wide (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.08,
+          "scaleTo": 1,
+          "originX": 50,
+          "originY": 50
+        },
+        "overlay": {
+          "text": "00:00 – 02:00 Uhr",
+          "style": "caption",
+          "position": "top",
+          "delaySeconds": 0.25
+        }
+      },
+      {
+        "imageNumber": 23,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 23.png",
+        "startSeconds": 57.52,
+        "endSeconds": 60.2,
+        "durationSeconds": 2.68,
+        "visualPurpose": "Hauptfigur setzt sich entspannt im Bett auf",
+        "topicAnchor": "Die geheimnisvolle Stunde dazwischen",
+        "visualForm": "medium (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.03,
+          "scaleTo": 1.1,
+          "originX": 32,
+          "originY": 45
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 24,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 24.png",
+        "startSeconds": 60.2,
+        "endSeconds": 63.78,
+        "durationSeconds": 3.58,
+        "visualPurpose": "Sanduhr rieselt ruhig in der stillen Kammer",
+        "topicAnchor": "Die geheimnisvolle Stunde dazwischen",
+        "visualForm": "close-up (Editorial-Stickman)",
+        "motion": {
+          "xFrom": -36,
+          "xTo": 36,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.06,
+          "scaleTo": 1.06,
+          "originX": 50,
+          "originY": 50
+        },
+        "overlay": {
+          "text": "„Die Wache“",
+          "style": "label",
+          "position": "top",
+          "delaySeconds": 0.25
+        }
+      },
+      {
+        "imageNumber": 25,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 25.png",
+        "startSeconds": 63.78,
+        "endSeconds": 66.42,
+        "durationSeconds": 2.64,
+        "visualPurpose": "Erholte Hauptfigur dehnt die Arme im Mondlicht",
+        "topicAnchor": "Die geheimnisvolle Stunde dazwischen",
+        "visualForm": "medium (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.03,
+          "scaleTo": 1.1,
+          "originX": 68,
+          "originY": 45
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 26,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 26.png",
+        "startSeconds": 66.42,
+        "endSeconds": 69.18,
+        "durationSeconds": 2.76,
+        "visualPurpose": "Blick auf eine glimmende Feuerstelle",
+        "topicAnchor": "Die geheimnisvolle Stunde dazwischen",
+        "visualForm": "medium (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1,
+          "scaleTo": 1.08,
+          "originX": 50,
+          "originY": 45
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 27,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 27.png",
+        "startSeconds": 69.18,
+        "endSeconds": 72.48,
+        "durationSeconds": 3.3,
+        "visualPurpose": "Strichfigur legt vorsichtig ein Holzscheit ins Feuer",
+        "topicAnchor": "Die geheimnisvolle Stunde dazwischen",
+        "visualForm": "medium (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.08,
+          "scaleTo": 1,
+          "originX": 50,
+          "originY": 50
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 28,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 28.png",
+        "startSeconds": 72.48,
+        "endSeconds": 74.82,
+        "durationSeconds": 2.34,
+        "visualPurpose": "Hauptfigur hält eine warme Ton-Tasse",
+        "topicAnchor": "Die geheimnisvolle Stunde dazwischen",
+        "visualForm": "close-up (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.03,
+          "scaleTo": 1.1,
+          "originX": 32,
+          "originY": 45
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 29,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 29.png",
+        "startSeconds": 74.82,
+        "endSeconds": 77.9,
+        "durationSeconds": 3.08,
+        "visualPurpose": "Strichfigur schaut nachdenklich aus dem kleinen Fenster",
+        "topicAnchor": "Die geheimnisvolle Stunde dazwischen",
+        "visualForm": "medium (Editorial-Stickman)",
+        "motion": {
+          "xFrom": -36,
+          "xTo": 36,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.06,
+          "scaleTo": 1.06,
+          "originX": 50,
+          "originY": 50
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 30,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 30.png",
+        "startSeconds": 77.9,
+        "endSeconds": 80.68,
+        "durationSeconds": 2.78,
+        "visualPurpose": "Zwei Strichfiguren flüstern freundlich nebeneinander",
+        "topicAnchor": "Die geheimnisvolle Stunde dazwischen",
+        "visualForm": "medium (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.03,
+          "scaleTo": 1.1,
+          "originX": 68,
+          "originY": 45
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 31,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 31.png",
+        "startSeconds": 80.68,
+        "endSeconds": 83.04,
+        "durationSeconds": 2.36,
+        "visualPurpose": "Traumblase mit Fantasiebild über dem Bett",
+        "topicAnchor": "Die geheimnisvolle Stunde dazwischen",
+        "visualForm": "cutaway (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1,
+          "scaleTo": 1.08,
+          "originX": 50,
+          "originY": 45
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 32,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 32.png",
+        "startSeconds": 83.04,
+        "endSeconds": 86.12,
+        "durationSeconds": 3.08,
+        "visualPurpose": "Historischer Mediziner zeigt auf Pergamentrolle",
+        "topicAnchor": "Die geheimnisvolle Stunde dazwischen",
+        "visualForm": "medium (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.08,
+          "scaleTo": 1,
+          "originX": 50,
+          "originY": 50
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 33,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 33.png",
+        "startSeconds": 86.12,
+        "endSeconds": 89.34,
+        "durationSeconds": 3.22,
+        "visualPurpose": "Zwei Figuren halten einander entspannt an der Hand",
+        "topicAnchor": "Die geheimnisvolle Stunde dazwischen",
+        "visualForm": "medium (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.03,
+          "scaleTo": 1.1,
+          "originX": 32,
+          "originY": 45
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 34,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 34.png",
+        "startSeconds": 89.34,
+        "endSeconds": 91.6,
+        "durationSeconds": 2.26,
+        "visualPurpose": "Strichfigur mit kleiner Laterne auf leerem Dorfweg",
+        "topicAnchor": "Die geheimnisvolle Stunde dazwischen",
+        "visualForm": "wide (Editorial-Stickman)",
+        "motion": {
+          "xFrom": -36,
+          "xTo": 36,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.06,
+          "scaleTo": 1.06,
+          "originX": 50,
+          "originY": 50
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 35,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 35.png",
+        "startSeconds": 91.6,
+        "endSeconds": 94.28,
+        "durationSeconds": 2.68,
+        "visualPurpose": "Hauptfigur gähnt leise und legt sich wieder hin",
+        "topicAnchor": "Die geheimnisvolle Stunde dazwischen",
+        "visualForm": "close-up (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.03,
+          "scaleTo": 1.1,
+          "originX": 68,
+          "originY": 45
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 36,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 36.png",
+        "startSeconds": 94.28,
+        "endSeconds": 96.68,
+        "durationSeconds": 2.4,
+        "visualPurpose": "Zweite tiefe Schlafphase bis zur Morgendämmerung",
+        "topicAnchor": "Die geheimnisvolle Stunde dazwischen",
+        "visualForm": "wide (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1,
+          "scaleTo": 1.08,
+          "originX": 50,
+          "originY": 45
+        },
+        "overlay": {
+          "text": "Zweiter Schlaf (~4 Std.)",
+          "style": "card",
+          "position": "center",
+          "delaySeconds": 0.25
+        }
+      },
+      {
+        "imageNumber": 37,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 37.png",
+        "startSeconds": 96.68,
+        "endSeconds": 99.78,
+        "durationSeconds": 3.1,
+        "visualPurpose": "Hauptfigur staunt vor riesigen Archivregalen",
+        "topicAnchor": "Über 500 verlorene Belege",
+        "visualForm": "wide (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.08,
+          "scaleTo": 1,
+          "originX": 50,
+          "originY": 50
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 38,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 38.png",
+        "startSeconds": 99.78,
+        "endSeconds": 103.22,
+        "durationSeconds": 3.44,
+        "visualPurpose": "Historiker mit Lupe untersucht alte Handschriften",
+        "topicAnchor": "Über 500 verlorene Belege",
+        "visualForm": "medium (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.03,
+          "scaleTo": 1.1,
+          "originX": 32,
+          "originY": 45
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 39,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 39.png",
+        "startSeconds": 103.22,
+        "endSeconds": 106.38,
+        "durationSeconds": 3.16,
+        "visualPurpose": "Forscher notiert Funde auf Zettelkarten",
+        "topicAnchor": "Über 500 verlorene Belege",
+        "visualForm": "close-up (Editorial-Stickman)",
+        "motion": {
+          "xFrom": -36,
+          "xTo": 36,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.06,
+          "scaleTo": 1.06,
+          "originX": 50,
+          "originY": 50
+        },
+        "overlay": {
+          "text": "Roger Ekirch (2005)",
+          "style": "label",
+          "position": "top",
+          "delaySeconds": 0.25
+        }
+      },
+      {
+        "imageNumber": 40,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 40.png",
+        "startSeconds": 106.38,
+        "endSeconds": 109.42,
+        "durationSeconds": 3.04,
+        "visualPurpose": "Hunderte goldene Lesezeichen stecken in alten Büchern",
+        "topicAnchor": "Über 500 verlorene Belege",
+        "visualForm": "medium (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.03,
+          "scaleTo": 1.1,
+          "originX": 68,
+          "originY": 45
+        },
+        "overlay": {
+          "text": "Über 500 Belege",
+          "style": "caption",
+          "position": "top",
+          "delaySeconds": 0.25
+        }
+      },
+      {
+        "imageNumber": 41,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 41.png",
+        "startSeconds": 109.42,
+        "endSeconds": 112.94,
+        "durationSeconds": 3.52,
+        "visualPurpose": "Offenes Tagebuch mit sauberer alter Handschrift",
+        "topicAnchor": "Über 500 verlorene Belege",
+        "visualForm": "close-up (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1,
+          "scaleTo": 1.08,
+          "originX": 50,
+          "originY": 45
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 42,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 42.png",
+        "startSeconds": 112.94,
+        "endSeconds": 115.92,
+        "durationSeconds": 2.98,
+        "visualPurpose": "Strichfigur frühstückt morgens gelassen Brot",
+        "topicAnchor": "Über 500 verlorene Belege",
+        "visualForm": "medium (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.08,
+          "scaleTo": 1,
+          "originX": 50,
+          "originY": 50
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 43,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 43.png",
+        "startSeconds": 115.92,
+        "endSeconds": 120.1,
+        "durationSeconds": 4.18,
+        "visualPurpose": "Antike griechische Schriftrolle und Olivenbaum",
+        "topicAnchor": "Über 500 verlorene Belege",
+        "visualForm": "wide (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.03,
+          "scaleTo": 1.1,
+          "originX": 32,
+          "originY": 45
+        },
+        "overlay": {
+          "text": "Homer (Antike)",
+          "style": "label",
+          "position": "top",
+          "delaySeconds": 0.25
+        }
+      },
+      {
+        "imageNumber": 44,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 44.png",
+        "startSeconds": 120.1,
+        "endSeconds": 123.74,
+        "durationSeconds": 3.64,
+        "visualPurpose": "Historische englische Druckerpresse mit Büchern",
+        "topicAnchor": "Über 500 verlorene Belege",
+        "visualForm": "medium (Editorial-Stickman)",
+        "motion": {
+          "xFrom": -36,
+          "xTo": 36,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.06,
+          "scaleTo": 1.06,
+          "originX": 50,
+          "originY": 50
+        },
+        "overlay": {
+          "text": "London 1553",
+          "style": "caption",
+          "position": "top",
+          "delaySeconds": 0.25
+        }
+      },
+      {
+        "imageNumber": 45,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 45.png",
+        "startSeconds": 123.74,
+        "endSeconds": 126.34,
+        "durationSeconds": 2.6,
+        "visualPurpose": "Buchdeckel mit schwarzer Katzen-Silhouette",
+        "topicAnchor": "Über 500 verlorene Belege",
+        "visualForm": "close-up (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.03,
+          "scaleTo": 1.1,
+          "originX": 68,
+          "originY": 45
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 46,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 46.png",
+        "startSeconds": 126.34,
+        "endSeconds": 129.56,
+        "durationSeconds": 3.22,
+        "visualPurpose": "Romanfigur setzt sich wach im dunklen Raum auf",
+        "topicAnchor": "Über 500 verlorene Belege",
+        "visualForm": "medium (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1,
+          "scaleTo": 1.08,
+          "originX": 50,
+          "originY": 45
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 47,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 47.png",
+        "startSeconds": 129.56,
+        "endSeconds": 132.62,
+        "durationSeconds": 3.06,
+        "visualPurpose": "Figuren sprechen kurz, bevor sie wieder schlafen",
+        "topicAnchor": "Über 500 verlorene Belege",
+        "visualForm": "medium (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.08,
+          "scaleTo": 1,
+          "originX": 50,
+          "originY": 50
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 48,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 48.png",
+        "startSeconds": 132.62,
+        "endSeconds": 136.14,
+        "durationSeconds": 3.52,
+        "visualPurpose": "Spanische Windmühlen unter klarem Sternenhimmel",
+        "topicAnchor": "Über 500 verlorene Belege",
+        "visualForm": "wide (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.03,
+          "scaleTo": 1.1,
+          "originX": 32,
+          "originY": 45
+        },
+        "overlay": {
+          "text": "Don Quijote (1605)",
+          "style": "caption",
+          "position": "top",
+          "delaySeconds": 0.25
+        }
+      },
+      {
+        "imageNumber": 49,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 49.png",
+        "startSeconds": 136.14,
+        "endSeconds": 139.28,
+        "durationSeconds": 3.14,
+        "visualPurpose": "Ritterfigur erwacht in Rüstung neben Speer",
+        "topicAnchor": "Über 500 verlorene Belege",
+        "visualForm": "medium (Editorial-Stickman)",
+        "motion": {
+          "xFrom": -36,
+          "xTo": 36,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.06,
+          "scaleTo": 1.06,
+          "originX": 50,
+          "originY": 50
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 50,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 50.png",
+        "startSeconds": 139.28,
+        "endSeconds": 142.82,
+        "durationSeconds": 3.54,
+        "visualPurpose": "Historischer Gerichtssaal mit Zeugenbank",
+        "topicAnchor": "Über 500 verlorene Belege",
+        "visualForm": "wide (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.03,
+          "scaleTo": 1.1,
+          "originX": 68,
+          "originY": 45
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 51,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 51.png",
+        "startSeconds": 142.82,
+        "endSeconds": 146.1,
+        "durationSeconds": 3.28,
+        "visualPurpose": "Zeuge schwört ernsthaft vor dem Richter",
+        "topicAnchor": "Über 500 verlorene Belege",
+        "visualForm": "close-up (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1,
+          "scaleTo": 1.08,
+          "originX": 50,
+          "originY": 45
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 52,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 52.png",
+        "startSeconds": 146.1,
+        "endSeconds": 149.76,
+        "durationSeconds": 3.66,
+        "visualPurpose": "Nebelschwaden legen sich über die alten Uhren",
+        "topicAnchor": "Über 500 verlorene Belege",
+        "visualForm": "medium (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.08,
+          "scaleTo": 1,
+          "originX": 50,
+          "originY": 50
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 53,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 53.png",
+        "startSeconds": 149.76,
+        "endSeconds": 152.82,
+        "durationSeconds": 3.06,
+        "visualPurpose": "Laternenanzünder mit langer Stange in der Gasse",
+        "topicAnchor": "Der Angriff auf die Dunkelheit",
+        "visualForm": "wide (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.03,
+          "scaleTo": 1.1,
+          "originX": 32,
+          "originY": 45
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 54,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 54.png",
+        "startSeconds": 152.82,
+        "endSeconds": 156.54,
+        "durationSeconds": 3.72,
+        "visualPurpose": "Reihen leuchtender Laternen vertreiben die Nacht",
+        "topicAnchor": "Der Angriff auf die Dunkelheit",
+        "visualForm": "wide (Editorial-Stickman)",
+        "motion": {
+          "xFrom": -36,
+          "xTo": 36,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.06,
+          "scaleTo": 1.06,
+          "originX": 50,
+          "originY": 50
+        },
+        "overlay": {
+          "text": "Paris & London ~1670",
+          "style": "caption",
+          "position": "top",
+          "delaySeconds": 0.25
+        }
+      },
+      {
+        "imageNumber": 55,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 55.png",
+        "startSeconds": 156.54,
+        "endSeconds": 159.98,
+        "durationSeconds": 3.44,
+        "visualPurpose": "Diebisches Schattenspiel schrumpft im hellen Licht",
+        "topicAnchor": "Der Angriff auf die Dunkelheit",
+        "visualForm": "medium (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.03,
+          "scaleTo": 1.1,
+          "originX": 68,
+          "originY": 45
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 56,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 56.png",
+        "startSeconds": 159.98,
+        "endSeconds": 163.32,
+        "durationSeconds": 3.34,
+        "visualPurpose": "Gaswandleuchte strahlt im bürgerlichen Wohnzimmer",
+        "topicAnchor": "Der Angriff auf die Dunkelheit",
+        "visualForm": "medium (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1,
+          "scaleTo": 1.08,
+          "originX": 50,
+          "originY": 45
+        },
+        "overlay": {
+          "text": "Gaslicht (1800er)",
+          "style": "label",
+          "position": "top",
+          "delaySeconds": 0.25
+        }
+      },
+      {
+        "imageNumber": 57,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 57.png",
+        "startSeconds": 163.32,
+        "endSeconds": 165.64,
+        "durationSeconds": 2.32,
+        "visualPurpose": "Hauptfigur bleibt spät abends lesend wach",
+        "topicAnchor": "Der Angriff auf die Dunkelheit",
+        "visualForm": "medium (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.08,
+          "scaleTo": 1,
+          "originX": 50,
+          "originY": 50
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 58,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 58.png",
+        "startSeconds": 165.64,
+        "endSeconds": 170.06,
+        "durationSeconds": 4.42,
+        "visualPurpose": "Edisons leuchtende Glühbirne strahlt im Labor",
+        "topicAnchor": "Der Angriff auf die Dunkelheit",
+        "visualForm": "close-up (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.03,
+          "scaleTo": 1.1,
+          "originX": 32,
+          "originY": 45
+        },
+        "overlay": {
+          "text": "1879: Glühlampe",
+          "style": "card",
+          "position": "center",
+          "delaySeconds": 0.25
+        }
+      },
+      {
+        "imageNumber": 59,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 59.png",
+        "startSeconds": 170.06,
+        "endSeconds": 173.76,
+        "durationSeconds": 3.7,
+        "visualPurpose": "Wolkenkratzer und Straßen strahlen hell in der Nacht",
+        "topicAnchor": "Der Angriff auf die Dunkelheit",
+        "visualForm": "wide (Editorial-Stickman)",
+        "motion": {
+          "xFrom": -36,
+          "xTo": 36,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.06,
+          "scaleTo": 1.06,
+          "originX": 50,
+          "originY": 50
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 60,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 60.png",
+        "startSeconds": 173.76,
+        "endSeconds": 176.48,
+        "durationSeconds": 2.72,
+        "visualPurpose": "Hauptfigur feiert noch um Mitternacht unter Lichtern",
+        "topicAnchor": "Der Angriff auf die Dunkelheit",
+        "visualForm": "medium (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.03,
+          "scaleTo": 1.1,
+          "originX": 68,
+          "originY": 45
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 61,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 61.png",
+        "startSeconds": 176.48,
+        "endSeconds": 179.6,
+        "durationSeconds": 3.12,
+        "visualPurpose": "Uhrzeiger steht spät auf dreiundzwanzig Uhr",
+        "topicAnchor": "Der Angriff auf die Dunkelheit",
+        "visualForm": "close-up (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1,
+          "scaleTo": 1.08,
+          "originX": 50,
+          "originY": 45
+        },
+        "overlay": {
+          "text": "23:00 Uhr wach",
+          "style": "caption",
+          "position": "top",
+          "delaySeconds": 0.25
+        }
+      },
+      {
+        "imageNumber": 62,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 62.png",
+        "startSeconds": 179.6,
+        "endSeconds": 182.7,
+        "durationSeconds": 3.1,
+        "visualPurpose": "Schockierte Hauptfigur schaut morgens auf den Wecker",
+        "topicAnchor": "Der Angriff auf die Dunkelheit",
+        "visualForm": "close-up (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.08,
+          "scaleTo": 1,
+          "originX": 50,
+          "originY": 50
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 63,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 63.png",
+        "startSeconds": 182.7,
+        "endSeconds": 186,
+        "durationSeconds": 3.3,
+        "visualPurpose": "Riesige Dampfmaschinen und Zahnräder drehen sich",
+        "topicAnchor": "Stechuhr gegen biologische Uhr",
+        "visualForm": "wide (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.03,
+          "scaleTo": 1.1,
+          "originX": 32,
+          "originY": 45
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 64,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 64.png",
+        "startSeconds": 186,
+        "endSeconds": 189.68,
+        "durationSeconds": 3.68,
+        "visualPurpose": "Müde Arbeiter treten durch schweres Fabriktor",
+        "topicAnchor": "Stechuhr gegen biologische Uhr",
+        "visualForm": "wide (Editorial-Stickman)",
+        "motion": {
+          "xFrom": -36,
+          "xTo": 36,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.06,
+          "scaleTo": 1.06,
+          "originX": 50,
+          "originY": 50
+        },
+        "overlay": {
+          "text": "06:00 Uhr Schichtbeginn",
+          "style": "caption",
+          "position": "top",
+          "delaySeconds": 0.25
+        }
+      },
+      {
+        "imageNumber": 65,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 65.png",
+        "startSeconds": 189.68,
+        "endSeconds": 192.34,
+        "durationSeconds": 2.66,
+        "visualPurpose": "Kalenderblätter und Zeitzonen werden eng zusammengedrückt",
+        "topicAnchor": "Stechuhr gegen biologische Uhr",
+        "visualForm": "cutaway (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.03,
+          "scaleTo": 1.1,
+          "originX": 68,
+          "originY": 45
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 66,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 66.png",
+        "startSeconds": 192.34,
+        "endSeconds": 194.84,
+        "durationSeconds": 2.5,
+        "visualPurpose": "Zu kleine Bettzeit auf einem straffen Stundenrad",
+        "topicAnchor": "Stechuhr gegen biologische Uhr",
+        "visualForm": "close-up (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1,
+          "scaleTo": 1.08,
+          "originX": 50,
+          "originY": 45
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 67,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 67.png",
+        "startSeconds": 194.84,
+        "endSeconds": 196.66,
+        "durationSeconds": 1.82,
+        "visualPurpose": "Das Gehirn presst zwei Blöcke zu einem Schlaf",
+        "topicAnchor": "Stechuhr gegen biologische Uhr",
+        "visualForm": "cutaway (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.08,
+          "scaleTo": 1,
+          "originX": 50,
+          "originY": 50
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 68,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 68.png",
+        "startSeconds": 196.66,
+        "endSeconds": 200.12,
+        "durationSeconds": 3.46,
+        "visualPurpose": "Hauptfigur schläft schwer und tief ohne Unterbrechung",
+        "topicAnchor": "Stechuhr gegen biologische Uhr",
+        "visualForm": "medium (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.03,
+          "scaleTo": 1.1,
+          "originX": 32,
+          "originY": 45
+        },
+        "overlay": {
+          "text": "8-Stunden-Block",
+          "style": "label",
+          "position": "top",
+          "delaySeconds": 0.25
+        }
+      },
+      {
+        "imageNumber": 69,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 69.png",
+        "startSeconds": 200.12,
+        "endSeconds": 202.5,
+        "durationSeconds": 2.38,
+        "visualPurpose": "Alte Büchereien werden durch moderne Zeitungen verdrängt",
+        "topicAnchor": "Stechuhr gegen biologische Uhr",
+        "visualForm": "medium (Editorial-Stickman)",
+        "motion": {
+          "xFrom": -36,
+          "xTo": 36,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.06,
+          "scaleTo": 1.06,
+          "originX": 50,
+          "originY": 50
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 70,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 70.png",
+        "startSeconds": 202.5,
+        "endSeconds": 205.3,
+        "durationSeconds": 2.8,
+        "visualPurpose": "Ängstliche Figur sitzt hellwach im modernen Bett",
+        "topicAnchor": "Stechuhr gegen biologische Uhr",
+        "visualForm": "close-up (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.03,
+          "scaleTo": 1.1,
+          "originX": 68,
+          "originY": 45
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 71,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 71.png",
+        "startSeconds": 205.3,
+        "endSeconds": 208.4,
+        "durationSeconds": 3.1,
+        "visualPurpose": "Arzt verschreibt Schlaftabletten auf Block",
+        "topicAnchor": "Stechuhr gegen biologische Uhr",
+        "visualForm": "medium (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1,
+          "scaleTo": 1.08,
+          "originX": 50,
+          "originY": 45
+        },
+        "overlay": {
+          "text": "Diagnose: Insomnie",
+          "style": "label",
+          "position": "top",
+          "delaySeconds": 0.25
+        }
+      },
+      {
+        "imageNumber": 72,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 72.png",
+        "startSeconds": 208.4,
+        "endSeconds": 210.92,
+        "durationSeconds": 2.52,
+        "visualPurpose": "Apothekenfläschchen und Medikamente füllen den Tisch",
+        "topicAnchor": "Stechuhr gegen biologische Uhr",
+        "visualForm": "close-up (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.08,
+          "scaleTo": 1,
+          "originX": 50,
+          "originY": 50
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 73,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 73.png",
+        "startSeconds": 210.92,
+        "endSeconds": 215.4,
+        "durationSeconds": 4.48,
+        "visualPurpose": "Wissenschaftler schüttelt zweifelnd den Kopf über Büchern",
+        "topicAnchor": "Der Beweis aus dem Schlaflabor",
+        "visualForm": "medium (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.03,
+          "scaleTo": 1.1,
+          "originX": 32,
+          "originY": 45
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 74,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 74.png",
+        "startSeconds": 215.4,
+        "endSeconds": 219.88,
+        "durationSeconds": 4.48,
+        "visualPurpose": "Modernes Schlaflabor in Washington",
+        "topicAnchor": "Der Beweis aus dem Schlaflabor",
+        "visualForm": "wide (Editorial-Stickman)",
+        "motion": {
+          "xFrom": -36,
+          "xTo": 36,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.06,
+          "scaleTo": 1.06,
+          "originX": 50,
+          "originY": 50
+        },
+        "overlay": {
+          "text": "NIMH-Studie 1992",
+          "style": "card",
+          "position": "center",
+          "delaySeconds": 0.25
+        }
+      },
+      {
+        "imageNumber": 75,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 75.png",
+        "startSeconds": 219.88,
+        "endSeconds": 223.22,
+        "durationSeconds": 3.34,
+        "visualPurpose": "Dr. Thomas Wehr prüft Testprotokolle im Labor",
+        "topicAnchor": "Der Beweis aus dem Schlaflabor",
+        "visualForm": "medium (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.03,
+          "scaleTo": 1.1,
+          "originX": 68,
+          "originY": 45
+        },
+        "overlay": {
+          "text": "Dr. Thomas Wehr",
+          "style": "label",
+          "position": "top",
+          "delaySeconds": 0.25
+        }
+      },
+      {
+        "imageNumber": 76,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 76.png",
+        "startSeconds": 223.22,
+        "endSeconds": 226.7,
+        "durationSeconds": 3.48,
+        "visualPurpose": "Freiwillige beziehen schlichte abgedunkelte Zimmer",
+        "topicAnchor": "Der Beweis aus dem Schlaflabor",
+        "visualForm": "wide (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1,
+          "scaleTo": 1.08,
+          "originX": 50,
+          "originY": 45
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 77,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 77.png",
+        "startSeconds": 226.7,
+        "endSeconds": 230.12,
+        "durationSeconds": 3.42,
+        "visualPurpose": "Schalter legt komplette künstliche Beleuchtung lahm",
+        "topicAnchor": "Der Beweis aus dem Schlaflabor",
+        "visualForm": "close-up (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.08,
+          "scaleTo": 1,
+          "originX": 50,
+          "originY": 50
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 78,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 78.png",
+        "startSeconds": 230.12,
+        "endSeconds": 232.52,
+        "durationSeconds": 2.4,
+        "visualPurpose": "Schwarzer Lichtvorhang schließt Zimmer komplett ein",
+        "topicAnchor": "Der Beweis aus dem Schlaflabor",
+        "visualForm": "medium (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.03,
+          "scaleTo": 1.1,
+          "originX": 32,
+          "originY": 45
+        },
+        "overlay": {
+          "text": "14 Std. Dunkelheit",
+          "style": "caption",
+          "position": "top",
+          "delaySeconds": 0.25
+        }
+      },
+      {
+        "imageNumber": 79,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 79.png",
+        "startSeconds": 232.52,
+        "endSeconds": 235.36,
+        "durationSeconds": 2.84,
+        "visualPurpose": "Heller Tageslicht-Abschnitt für genau zehn Stunden",
+        "topicAnchor": "Der Beweis aus dem Schlaflabor",
+        "visualForm": "split (Editorial-Stickman)",
+        "motion": {
+          "xFrom": -36,
+          "xTo": 36,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.06,
+          "scaleTo": 1.06,
+          "originX": 50,
+          "originY": 50
+        },
+        "overlay": {
+          "text": "10 Std. Licht",
+          "style": "caption",
+          "position": "top",
+          "delaySeconds": 0.25
+        }
+      },
+      {
+        "imageNumber": 80,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 80.png",
+        "startSeconds": 235.36,
+        "endSeconds": 238.74,
+        "durationSeconds": 3.38,
+        "visualPurpose": "Probanden schlafen zunächst elf Stunden tief nach",
+        "topicAnchor": "Der Beweis aus dem Schlaflabor",
+        "visualForm": "medium (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.03,
+          "scaleTo": 1.1,
+          "originX": 68,
+          "originY": 45
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 81,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 81.png",
+        "startSeconds": 238.74,
+        "endSeconds": 240.74,
+        "durationSeconds": 2,
+        "visualPurpose": "Kurve zeigt Abbau der modernen Schlafschuld",
+        "topicAnchor": "Der Beweis aus dem Schlaflabor",
+        "visualForm": "close-up (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1,
+          "scaleTo": 1.08,
+          "originX": 50,
+          "originY": 45
+        },
+        "overlay": {
+          "text": "Schlafdefizit abbauen",
+          "style": "caption",
+          "position": "top",
+          "delaySeconds": 0.25
+        }
+      },
+      {
+        "imageNumber": 82,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 82.png",
+        "startSeconds": 240.74,
+        "endSeconds": 243.72,
+        "durationSeconds": 2.98,
+        "visualPurpose": "Forscher starrt verblüfft auf EEG-Wellen",
+        "topicAnchor": "Der Beweis aus dem Schlaflabor",
+        "visualForm": "close-up (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.08,
+          "scaleTo": 1,
+          "originX": 50,
+          "originY": 50
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 83,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 83.png",
+        "startSeconds": 243.72,
+        "endSeconds": 247.24,
+        "durationSeconds": 3.52,
+        "visualPurpose": "Zwei Schlafberge auf dem Monitor getrennt durch Pause",
+        "topicAnchor": "Der Beweis aus dem Schlaflabor",
+        "visualForm": "cutaway (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.03,
+          "scaleTo": 1.1,
+          "originX": 32,
+          "originY": 45
+        },
+        "overlay": {
+          "text": "4 Std. + Pause + 4 Std.",
+          "style": "card",
+          "position": "center",
+          "delaySeconds": 0.25
+        }
+      },
+      {
+        "imageNumber": 84,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 84.png",
+        "startSeconds": 247.24,
+        "endSeconds": 249.6,
+        "durationSeconds": 2.36,
+        "visualPurpose": "Erste vier Stunden ruhiger Schlaf auf dem Bett",
+        "topicAnchor": "Der Beweis aus dem Schlaflabor",
+        "visualForm": "medium (Editorial-Stickman)",
+        "motion": {
+          "xFrom": -36,
+          "xTo": 36,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.06,
+          "scaleTo": 1.06,
+          "originX": 50,
+          "originY": 50
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 85,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 85.png",
+        "startSeconds": 249.6,
+        "endSeconds": 252.36,
+        "durationSeconds": 2.76,
+        "visualPurpose": "Proband sitzt ruhig und meditiert im Dunkeln",
+        "topicAnchor": "Der Beweis aus dem Schlaflabor",
+        "visualForm": "medium (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.03,
+          "scaleTo": 1.1,
+          "originX": 68,
+          "originY": 45
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 86,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 86.png",
+        "startSeconds": 252.36,
+        "endSeconds": 255.58,
+        "durationSeconds": 3.22,
+        "visualPurpose": "Zweiter Schlaf blockweise bis zum Lichtwechsel",
+        "topicAnchor": "Der Beweis aus dem Schlaflabor",
+        "visualForm": "close-up (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1,
+          "scaleTo": 1.08,
+          "originX": 50,
+          "originY": 45
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 87,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 87.png",
+        "startSeconds": 255.58,
+        "endSeconds": 258.8,
+        "durationSeconds": 3.22,
+        "visualPurpose": "Labor-Blutprobe unter sauberer Analyse",
+        "topicAnchor": "Der Beweis aus dem Schlaflabor",
+        "visualForm": "close-up (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.08,
+          "scaleTo": 1,
+          "originX": 50,
+          "originY": 50
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 88,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 88.png",
+        "startSeconds": 258.8,
+        "endSeconds": 263,
+        "durationSeconds": 4.2,
+        "visualPurpose": "Ruhige blaue Welle flutet durch das Gehirn",
+        "topicAnchor": "Der Beweis aus dem Schlaflabor",
+        "visualForm": "cutaway (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.03,
+          "scaleTo": 1.1,
+          "originX": 32,
+          "originY": 45
+        },
+        "overlay": {
+          "text": "Hormon Prolaktin",
+          "style": "label",
+          "position": "top",
+          "delaySeconds": 0.25
+        }
+      },
+      {
+        "imageNumber": 89,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 89.png",
+        "startSeconds": 263,
+        "endSeconds": 266.44,
+        "durationSeconds": 3.44,
+        "visualPurpose": "Hauptfigur nickt verstehend angesichts der Uhr",
+        "topicAnchor": "Der Beweis aus dem Schlaflabor",
+        "visualForm": "medium (Editorial-Stickman)",
+        "motion": {
+          "xFrom": -36,
+          "xTo": 36,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.06,
+          "scaleTo": 1.06,
+          "originX": 50,
+          "originY": 50
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 90,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 90.png",
+        "startSeconds": 266.44,
+        "endSeconds": 270.56,
+        "durationSeconds": 4.12,
+        "visualPurpose": "Hauptfigur blickt zwischen historischem Bett und moderner Stadt",
+        "topicAnchor": "Warum dich dieses Erbe bis heute einholt",
+        "visualForm": "split (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.03,
+          "scaleTo": 1.1,
+          "originX": 68,
+          "originY": 45
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 91,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 91.png",
+        "startSeconds": 270.56,
+        "endSeconds": 273.5,
+        "durationSeconds": 2.94,
+        "visualPurpose": "Blaues Handylicht leuchtet grell ins Gesicht der Hauptfigur",
+        "topicAnchor": "Warum dich dieses Erbe bis heute einholt",
+        "visualForm": "close-up (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1,
+          "scaleTo": 1.08,
+          "originX": 50,
+          "originY": 45
+        },
+        "overlay": {
+          "text": "22:00 Uhr: Blaues Licht",
+          "style": "caption",
+          "position": "top",
+          "delaySeconds": 0.25
+        }
+      },
+      {
+        "imageNumber": 92,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 92.png",
+        "startSeconds": 273.5,
+        "endSeconds": 278.52,
+        "durationSeconds": 5.02,
+        "visualPurpose": "Mehrere leuchtende Monitore und Fernseher im Wohnzimmer",
+        "topicAnchor": "Warum dich dieses Erbe bis heute einholt",
+        "visualForm": "medium (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.08,
+          "scaleTo": 1,
+          "originX": 50,
+          "originY": 50
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 93,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 93.png",
+        "startSeconds": 278.52,
+        "endSeconds": 281.58,
+        "durationSeconds": 3.06,
+        "visualPurpose": "Sonne-Signal täuscht dem Gehirn Tag vor",
+        "topicAnchor": "Warum dich dieses Erbe bis heute einholt",
+        "visualForm": "cutaway (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.03,
+          "scaleTo": 1.1,
+          "originX": 32,
+          "originY": 45
+        },
+        "overlay": {
+          "text": "Melatonin gestoppt",
+          "style": "label",
+          "position": "top",
+          "delaySeconds": 0.25
+        }
+      },
+      {
+        "imageNumber": 94,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 94.png",
+        "startSeconds": 281.58,
+        "endSeconds": 285.44,
+        "durationSeconds": 3.86,
+        "visualPurpose": "Wecker steht spät in der Nacht vor Müdigkeit",
+        "topicAnchor": "Warum dich dieses Erbe bis heute einholt",
+        "visualForm": "close-up (Editorial-Stickman)",
+        "motion": {
+          "xFrom": -36,
+          "xTo": 36,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.06,
+          "scaleTo": 1.06,
+          "originX": 50,
+          "originY": 50
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 95,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 95.png",
+        "startSeconds": 285.44,
+        "endSeconds": 287.78,
+        "durationSeconds": 2.34,
+        "visualPurpose": "Schrill klingelnder Wecker wirft Figur aus dem Bett",
+        "topicAnchor": "Warum dich dieses Erbe bis heute einholt",
+        "visualForm": "medium (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.03,
+          "scaleTo": 1.1,
+          "originX": 68,
+          "originY": 45
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 96,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 96.png",
+        "startSeconds": 287.78,
+        "endSeconds": 291.38,
+        "durationSeconds": 3.6,
+        "visualPurpose": "Entspannte Figur schläft früher bei gedimmtem Licht ein",
+        "topicAnchor": "Warum dich dieses Erbe bis heute einholt",
+        "visualForm": "medium (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1,
+          "scaleTo": 1.08,
+          "originX": 50,
+          "originY": 45
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 97,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 97.png",
+        "startSeconds": 291.38,
+        "endSeconds": 294.94,
+        "durationSeconds": 3.56,
+        "visualPurpose": "Hauptfigur schaut ruhig auf die Uhr um drei Uhr morgens",
+        "topicAnchor": "Warum dich dieses Erbe bis heute einholt",
+        "visualForm": "close-up (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.08,
+          "scaleTo": 1,
+          "originX": 50,
+          "originY": 50
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 98,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 98.png",
+        "startSeconds": 294.94,
+        "endSeconds": 299.68,
+        "durationSeconds": 4.74,
+        "visualPurpose": "Gelehrter Arzt schreibt fünfzehnhundertneunundsiebzig am Pult",
+        "topicAnchor": "Warum dich dieses Erbe bis heute einholt",
+        "visualForm": "medium (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.03,
+          "scaleTo": 1.1,
+          "originX": 32,
+          "originY": 45
+        },
+        "overlay": {
+          "text": "1579: Laurent Joubert",
+          "style": "label",
+          "position": "top",
+          "delaySeconds": 0.25
+        }
+      },
+      {
+        "imageNumber": 99,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 99.png",
+        "startSeconds": 299.68,
+        "endSeconds": 303.42,
+        "durationSeconds": 3.74,
+        "visualPurpose": "Zwei Figuren reden entspannt im warmen Kaminschein",
+        "topicAnchor": "Warum dich dieses Erbe bis heute einholt",
+        "visualForm": "medium (Editorial-Stickman)",
+        "motion": {
+          "xFrom": -36,
+          "xTo": 36,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.06,
+          "scaleTo": 1.06,
+          "originX": 50,
+          "originY": 50
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 100,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 100.png",
+        "startSeconds": 303.42,
+        "endSeconds": 307.22,
+        "durationSeconds": 3.8,
+        "visualPurpose": "Ruhige Kerzenflamme brennt friedlich in historischer Stube",
+        "topicAnchor": "Warum dich dieses Erbe bis heute einholt",
+        "visualForm": "wide (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.03,
+          "scaleTo": 1.1,
+          "originX": 68,
+          "originY": 45
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 101,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 101.png",
+        "startSeconds": 307.22,
+        "endSeconds": 311.08,
+        "durationSeconds": 3.86,
+        "visualPurpose": "Großes rotes Ausrufezeichen über schlafloser Figur",
+        "topicAnchor": "Warum dich dieses Erbe bis heute einholt",
+        "visualForm": "medium (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1,
+          "scaleTo": 1.08,
+          "originX": 50,
+          "originY": 45
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 102,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 102.png",
+        "startSeconds": 311.08,
+        "endSeconds": 314.1,
+        "durationSeconds": 3.02,
+        "visualPurpose": "Figur starrt unruhig auf leuchtende Uhr",
+        "topicAnchor": "Warum dich dieses Erbe bis heute einholt",
+        "visualForm": "close-up (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.08,
+          "scaleTo": 1,
+          "originX": 50,
+          "originY": 50
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 103,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 103.png",
+        "startSeconds": 314.1,
+        "endSeconds": 317.58,
+        "durationSeconds": 3.48,
+        "visualPurpose": "Stresswellen halten die Figur hellwach",
+        "topicAnchor": "Warum dich dieses Erbe bis heute einholt",
+        "visualForm": "cutaway (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.03,
+          "scaleTo": 1.1,
+          "originX": 32,
+          "originY": 45
+        },
+        "overlay": {
+          "text": "Stress verhindert Schlaf 2",
+          "style": "caption",
+          "position": "top",
+          "delaySeconds": 0.25
+        }
+      },
+      {
+        "imageNumber": 104,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 104.png",
+        "startSeconds": 317.58,
+        "endSeconds": 320.52,
+        "durationSeconds": 2.94,
+        "visualPurpose": "Zwei Figuren schauen verwundert auf einen Kalender",
+        "topicAnchor": "Warum nicht alle gleich schlafen",
+        "visualForm": "medium (Editorial-Stickman)",
+        "motion": {
+          "xFrom": -36,
+          "xTo": 36,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.06,
+          "scaleTo": 1.06,
+          "originX": 50,
+          "originY": 50
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 105,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 105.png",
+        "startSeconds": 320.52,
+        "endSeconds": 324.5,
+        "durationSeconds": 3.98,
+        "visualPurpose": "Kurze Sommernacht lässt kaum Dunkelheit übrig",
+        "topicAnchor": "Warum nicht alle gleich schlafen",
+        "visualForm": "wide (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.03,
+          "scaleTo": 1.1,
+          "originX": 68,
+          "originY": 45
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 106,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 106.png",
+        "startSeconds": 324.5,
+        "endSeconds": 328.24,
+        "durationSeconds": 3.74,
+        "visualPurpose": "Kurze blaue Nachtspanne zwischen Abend und Morgen",
+        "topicAnchor": "Warum nicht alle gleich schlafen",
+        "visualForm": "split (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1,
+          "scaleTo": 1.08,
+          "originX": 50,
+          "originY": 45
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 107,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 107.png",
+        "startSeconds": 328.24,
+        "endSeconds": 330.8,
+        "durationSeconds": 2.56,
+        "visualPurpose": "Sommerliche Strichfigur schläft bis früh",
+        "topicAnchor": "Warum nicht alle gleich schlafen",
+        "visualForm": "medium (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.08,
+          "scaleTo": 1,
+          "originX": 50,
+          "originY": 50
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 108,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 108.png",
+        "startSeconds": 330.8,
+        "endSeconds": 334.28,
+        "durationSeconds": 3.48,
+        "visualPurpose": "Schneebedecktes Dorf unter langer Winternacht",
+        "topicAnchor": "Warum nicht alle gleich schlafen",
+        "visualForm": "wide (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.03,
+          "scaleTo": 1.1,
+          "originX": 32,
+          "originY": 45
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 109,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 109.png",
+        "startSeconds": 334.28,
+        "endSeconds": 336.56,
+        "durationSeconds": 2.28,
+        "visualPurpose": "Hauptfigur zeigt erklärend auf Sonne und Bett",
+        "topicAnchor": "Warum nicht alle gleich schlafen",
+        "visualForm": "medium (Editorial-Stickman)",
+        "motion": {
+          "xFrom": -36,
+          "xTo": 36,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.06,
+          "scaleTo": 1.06,
+          "originX": 50,
+          "originY": 50
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 110,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 110.png",
+        "startSeconds": 336.56,
+        "endSeconds": 339.88,
+        "durationSeconds": 3.32,
+        "visualPurpose": "Uhr teilt die Nacht sauber in zwei Schlafbögen",
+        "topicAnchor": "Warum nicht alle gleich schlafen",
+        "visualForm": "cutaway (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.03,
+          "scaleTo": 1.1,
+          "originX": 68,
+          "originY": 45
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 111,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 111.png",
+        "startSeconds": 339.88,
+        "endSeconds": 345.04,
+        "durationSeconds": 5.16,
+        "visualPurpose": "Drei klare Phasen leuchten nacheinander auf",
+        "topicAnchor": "Warum nicht alle gleich schlafen",
+        "visualForm": "medium (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1,
+          "scaleTo": 1.08,
+          "originX": 50,
+          "originY": 45
+        },
+        "overlay": {
+          "text": "4h → Wache → 4h",
+          "style": "card",
+          "position": "center",
+          "delaySeconds": 0.25
+        }
+      },
+      {
+        "imageNumber": 112,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 112.png",
+        "startSeconds": 345.04,
+        "endSeconds": 348.86,
+        "durationSeconds": 3.82,
+        "visualPurpose": "Hauptfigur schaltet abends Smartphone rechtzeitig weg",
+        "topicAnchor": "Gelassenheit um drei Uhr morgens",
+        "visualForm": "medium (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.08,
+          "scaleTo": 1,
+          "originX": 50,
+          "originY": 50
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 113,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 113.png",
+        "startSeconds": 348.86,
+        "endSeconds": 351.28,
+        "durationSeconds": 2.42,
+        "visualPurpose": "Hauptfigur öffnet um drei Uhr ruhig die Augen",
+        "topicAnchor": "Gelassenheit um drei Uhr morgens",
+        "visualForm": "close-up (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.03,
+          "scaleTo": 1.1,
+          "originX": 32,
+          "originY": 45
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 114,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 114.png",
+        "startSeconds": 351.28,
+        "endSeconds": 353.76,
+        "durationSeconds": 2.48,
+        "visualPurpose": "Ruhige Mondstrahlen fallen ins moderne Zimmer",
+        "topicAnchor": "Gelassenheit um drei Uhr morgens",
+        "visualForm": "wide (Editorial-Stickman)",
+        "motion": {
+          "xFrom": -36,
+          "xTo": 36,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.06,
+          "scaleTo": 1.06,
+          "originX": 50,
+          "originY": 50
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 115,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 115.png",
+        "startSeconds": 353.76,
+        "endSeconds": 356.4,
+        "durationSeconds": 2.64,
+        "visualPurpose": "Hand bleibt ruhig auf der Decke statt zum Handy",
+        "topicAnchor": "Gelassenheit um drei Uhr morgens",
+        "visualForm": "close-up (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.03,
+          "scaleTo": 1.1,
+          "originX": 68,
+          "originY": 45
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 116,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 116.png",
+        "startSeconds": 356.4,
+        "endSeconds": 360.34,
+        "durationSeconds": 3.94,
+        "visualPurpose": "Hauptfigur blickt gelassen mit Lächeln zur Decke",
+        "topicAnchor": "Gelassenheit um drei Uhr morgens",
+        "visualForm": "close-up (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1,
+          "scaleTo": 1.08,
+          "originX": 50,
+          "originY": 45
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 117,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 117.png",
+        "startSeconds": 360.34,
+        "endSeconds": 363.48,
+        "durationSeconds": 3.14,
+        "visualPurpose": "Hauptfigur schließt gelassen die Augen für Etappe zwei",
+        "topicAnchor": "Gelassenheit um drei Uhr morgens",
+        "visualForm": "medium (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.08,
+          "scaleTo": 1,
+          "originX": 50,
+          "originY": 50
+        },
+        "overlay": null
+      },
+      {
+        "imageNumber": 118,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/images/Bild 118.png",
+        "startSeconds": 363.48,
+        "endSeconds": 366.98,
+        "durationSeconds": 3.5,
+        "visualPurpose": "Sanftes Morgenlicht erhellt das Schlafzimmer zum Schluss",
+        "topicAnchor": "Gelassenheit um drei Uhr morgens",
+        "visualForm": "wide (Editorial-Stickman)",
+        "motion": {
+          "xFrom": 0,
+          "xTo": 0,
+          "yFrom": 0,
+          "yTo": 0,
+          "scaleFrom": 1.03,
+          "scaleTo": 1.1,
+          "originX": 32,
+          "originY": 45
+        },
+        "overlay": null
+      }
+    ],
+    "sounds": [
+      {
+        "imageNumber": 2,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/sfx/01-tick-tension.wav",
+        "volume": 0.14,
+        "durationSeconds": 0.16,
+        "fromSeconds": 2.46
+      },
+      {
+        "imageNumber": 12,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/sfx/02-whoosh-soft.wav",
+        "volume": 0.12,
+        "durationSeconds": 0.8,
+        "fromSeconds": 28.56
+      },
+      {
+        "imageNumber": 19,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/sfx/03-bell-reveal.wav",
+        "volume": 0.11,
+        "durationSeconds": 1.4,
+        "fromSeconds": 47.54
+      },
+      {
+        "imageNumber": 24,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/sfx/04-sandglass-trickle.wav",
+        "volume": 0.1,
+        "durationSeconds": 2.5,
+        "fromSeconds": 60.2
+      },
+      {
+        "imageNumber": 41,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/sfx/05-pop-highlight.wav",
+        "volume": 0.14,
+        "durationSeconds": 0.22,
+        "fromSeconds": 109.42
+      },
+      {
+        "imageNumber": 58,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/sfx/06-bell-reveal.wav",
+        "volume": 0.13,
+        "durationSeconds": 1.4,
+        "fromSeconds": 165.64
+      },
+      {
+        "imageNumber": 70,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/sfx/07-boom-impact.wav",
+        "volume": 0.14,
+        "durationSeconds": 1.2,
+        "fromSeconds": 202.5
+      },
+      {
+        "imageNumber": 79,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/sfx/08-pop-highlight.wav",
+        "volume": 0.14,
+        "durationSeconds": 0.22,
+        "fromSeconds": 232.52
+      },
+      {
+        "imageNumber": 91,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/sfx/09-whoosh-fast.wav",
+        "volume": 0.13,
+        "durationSeconds": 0.45,
+        "fromSeconds": 270.56
+      },
+      {
+        "imageNumber": 104,
+        "file": "__render/2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen/sfx/10-tick-tension.wav",
+        "volume": 0.14,
+        "durationSeconds": 0.16,
+        "fromSeconds": 317.58
+      }
+    ],
+    "backgroundMusicFile": null,
+    "backgroundMusicVolume": 0.08
+  }
+}

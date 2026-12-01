@@ -1,0 +1,559 @@
+{
+  "schemaVersion": 1,
+  "status": "READY",
+  "videoTitle": "Warum schliefen Menschen früher in zwei Etappen?",
+  "targetDurationSeconds": 420,
+  "scriptWords": 1184,
+  "imageCount": 118,
+  "chapters": [
+    {
+      "key": "hook",
+      "name": "Um drei Uhr wach",
+      "era": "Heute (Schlafzimmer) ↔ Vergangenheit",
+      "shots": [
+        [
+          "Du legst dich abends ins Bett und wachst acht Stunden später wieder auf.",
+          "Die Hauptfigur schläft abends ruhig im modernen Bett ein und streckt sich morgens am Wecker"
+        ],
+        [
+          "Doch wenn du nachts um drei Uhr die Decke anstarrst,",
+          "Hauptfigur liegt um drei Uhr hellwach im Dunkeln"
+        ],
+        [
+          "befürchtest du sofort eine ernste Schlafstörung.",
+          "Hauptfigur sitzt besorgt auf der Bettkante"
+        ],
+        [
+          "Warum schliefen Menschen früher trotzdem jeden Winter in zwei Etappen?",
+          "Zweigeteilter Zeitbalken symbolisiert zwei Schlafphasen"
+        ]
+      ]
+    },
+    {
+      "key": "mythos",
+      "name": "Der Mythos der acht Stunden",
+      "era": "Industrielle Gegenwart vs. Vormoderne",
+      "shots": [
+        [
+          "Du hörst heute überall dieselbe feste Regel:",
+          "Moderne Gesundheitsgrafik mit Acht-Stunden-Uhr"
+        ],
+        [
+          "Ein erwachsener Mensch braucht acht Stunden ununterbrochenen Schlaf.",
+          "Strichfigur zeigt auf durchgehende blaue Linie"
+        ],
+        [
+          "Wenn du zwischendurch wach wirst, greifst du panisch zum Handy und fühlst dich erschöpft.",
+          "Erschöpfte Strichfigur blickt im Dunkeln aufs Handy und trinkt später Kaffee"
+        ],
+        [
+          "Dieses feste Ideal ist jedoch eine ziemlich junge Erfindung.",
+          "Fabrik-Silhouetten und Stechuhren erscheinen"
+        ],
+        [
+          "Für den größten Teil der Menschheitsgeschichte",
+          "Zeitreise durch antike und mittelalterliche Dörfer"
+        ],
+        [
+          "bestimmte kein Wecker deinen Rhythmus, sondern die Sonne.",
+          "Die Sonne sinkt hinter bewaldeten Hügeln"
+        ],
+        [
+          "Und genau das schuf für dich eine völlig andere Form der Nacht.",
+          "Ein Dorf versinkt in tiefer, ruhiger Dunkelheit"
+        ]
+      ]
+    },
+    {
+      "key": "problem1",
+      "name": "Lange Winternächte und der erste Schlaf",
+      "era": "Winterabend auf dem Land, 17. Jahrhundert",
+      "shots": [
+        [
+          "Stell dir vor, du lebst im siebzehnten Jahrhundert auf dem Land.",
+          "Hauptfigur in historischer Tunika vor Holzhütte"
+        ],
+        [
+          "Es ist November, und schon um sechzehn Uhr wird es stockdunkel.",
+          "Dichter früher Abendhimmel ohne Straßenlicht"
+        ],
+        [
+          "Kerzen aus Bienenwachs waren teuer und reichten nicht für alle.",
+          "Spärliche einzelne Talgkerze wirft schwaches Licht"
+        ],
+        [
+          "Öllampen rußten stark und brannten schnell herunter.",
+          "Eine kleine Öllampe geht mit Rauchfaden aus"
+        ],
+        [
+          "Was machst du also an einem vierzehn Stunden langen Winterabend?",
+          "Hauptfigur zuckt ratlos die Schultern im Dunkeln"
+        ],
+        [
+          "Du gehst früh ins Bett, oft schon gegen einundzwanzig Uhr.",
+          "Hauptfigur kriecht früh unter eine dicke Wolldecke"
+        ],
+        [
+          "Dein erschöpfter Körper fällt schnell in tiefen Schlummer.",
+          "Friedlicher tiefer Schlaf im ruhigen Holzzimmer"
+        ],
+        [
+          "Das war die erste Etappe, genannt der erste Schlaf.",
+          "Erster Schlaf markiert die ruhige erste Nachthälfte"
+        ],
+        [
+          "Etwa vier Stunden lang schaltete das Gehirn komplett ab.",
+          "Ruhiger Sternenhimmel dreht sich über dem Dach"
+        ],
+        [
+          "Bis dein Körper rund um Mitternacht von selbst die Augen öffnete.",
+          "Hauptfigur öffnet nachts ruhig die Augen"
+        ]
+      ]
+    },
+    {
+      "key": "wache",
+      "name": "Die geheimnisvolle Stunde dazwischen",
+      "era": "Mitternacht bis 2 Uhr, europäische Haushalte",
+      "shots": [
+        [
+          "Gegen Mitternacht oder ein Uhr morgens wurdest du wach.",
+          "Kleine Glocke schlägt still Mitternacht im Ort"
+        ],
+        [
+          "Doch niemand geriet damals in Panik oder wälzte sich nervös.",
+          "Hauptfigur setzt sich entspannt im Bett auf"
+        ],
+        [
+          "Im Gegenteil: Diese ein bis zwei Stunden hießen einfach die Wache.",
+          "Sanduhr rieselt ruhig in der stillen Kammer"
+        ],
+        [
+          "Dein Körper hatte bereits vier Stunden Tiefschlaf hinter sich.",
+          "Erholte Hauptfigur dehnt die Arme im Mondlicht"
+        ],
+        [
+          "Jetzt begann für viele Menschen der ruhigste Moment des Tages.",
+          "Blick auf eine glimmende Feuerstelle"
+        ],
+        [
+          "Manche standen auf, legten frisches Feuerholz auf die Glut",
+          "Strichfigur legt vorsichtig ein Holzscheit ins Feuer"
+        ],
+        [
+          "oder tranken einen Schluck Kräutertee in der Stille.",
+          "Hauptfigur hält eine warme Ton-Tasse"
+        ],
+        [
+          "Andere nutzten die Stille zum Beten oder zum Nachdenken über Träume.",
+          "Strichfigur schaut nachdenklich aus dem kleinen Fenster"
+        ],
+        [
+          "In großen Familienbetten plauderte man leise mit dem Partner",
+          "Zwei Strichfiguren flüstern freundlich nebeneinander"
+        ],
+        [
+          "oder erzählte sich die Träume aus dem ersten Schlaf.",
+          "Traumblase mit Fantasiebild über dem Bett"
+        ],
+        [
+          "Ärzte im sechzehnten Jahrhundert empfahlen diese Stunde sogar ausdrücklich",
+          "Historischer Mediziner zeigt auf Pergamentrolle"
+        ],
+        [
+          "für Zärtlichkeit zwischen Eheleuten, weil beide ausgeruht waren.",
+          "Zwei Figuren halten einander entspannt an der Hand"
+        ],
+        [
+          "Andere schlichen sogar noch kurz zum Nachbarhaus hinüber.",
+          "Strichfigur mit kleiner Laterne auf leerem Dorfweg"
+        ],
+        [
+          "Nach ein bis zwei ruhigen Stunden kehrte die Müdigkeit zurück.",
+          "Hauptfigur gähnt leise und legt sich wieder hin"
+        ],
+        [
+          "Jetzt begann der zweite Schlaf bis zum ersten Hahnenschrei.",
+          "Zweite tiefe Schlafphase bis zur Morgendämmerung"
+        ]
+      ]
+    },
+    {
+      "key": "beweise_geschichte",
+      "name": "Über 500 verlorene Belege",
+      "era": "Archive, Literatur & Gerichtsakten 1400–1800",
+      "shots": [
+        [
+          "Woher wissen wir heute so genau, dass Millionen Menschen so schliefen?",
+          "Hauptfigur staunt vor riesigen Archivregalen"
+        ],
+        [
+          "Wir wissen das sicher, weil ein Historiker siebzehn Jahre lang Archive durchkämmte.",
+          "Historiker mit Lupe untersucht alte Handschriften"
+        ],
+        [
+          "Der US-Forscher Roger Ekirch von der Virginia Tech Universität",
+          "Forscher notiert Funde auf Zettelkarten"
+        ],
+        [
+          "fand über fünfhundert eindeutige Hinweise in alten Dokumenten.",
+          "Hunderte goldene Lesezeichen stecken in alten Büchern"
+        ],
+        [
+          "In keinem einzigen Text wurde dieser doppelte Schlaf besonders erklärt.",
+          "Offenes Tagebuch mit sauberer alter Handschrift"
+        ],
+        [
+          "Die Autoren erwähnten ihn so selbstverständlich wie das Frühstück.",
+          "Strichfigur frühstückt morgens gelassen Brot"
+        ],
+        [
+          "Schon im antiken Griechenland schrieb der Dichter Homer über den ersten Schlaf.",
+          "Antike griechische Schriftrolle und Olivenbaum"
+        ],
+        [
+          "Im Jahr 1553 veröffentlichte der Engländer William Baldwin",
+          "Historische englische Druckerpresse mit Büchern"
+        ],
+        [
+          "seinen frühen Roman Beware the Cat in London.",
+          "Buchdeckel mit schwarzer Katzen-Silhouette"
+        ],
+        [
+          "Darin erwacht eine Figur ganz nebenbei nach ihrem ersten Schlaf,",
+          "Romanfigur setzt sich wach im dunklen Raum auf"
+        ],
+        [
+          "spricht mit ihren Zimmergenossen und schläft danach ruhig weiter.",
+          "Figuren sprechen kurz, bevor sie wieder schlafen"
+        ],
+        [
+          "Auch der Spanier Miguel de Cervantes beschrieb im Don Quijote von 1605,",
+          "Spanische Windmühlen unter klarem Sternenhimmel"
+        ],
+        [
+          "wie sein berühmter Ritter nach dem ersten Schlaf plötzlich erwacht.",
+          "Ritterfigur erwacht in Rüstung neben Speer"
+        ],
+        [
+          "Selbst in alten Gerichtsprotokollen tauchte der Begriff ständig auf.",
+          "Historischer Gerichtssaal mit Zeugenbank"
+        ],
+        [
+          "Zeugen gaben bei Verbrechen präzise an, dies passierte nach meinem ersten Schlaf.",
+          "Zeuge schwört ernsthaft vor dem Richter"
+        ],
+        [
+          "Doch warum verschwand dieser weltweite Rhythmus fast spurlos aus unserem Gedächtnis?",
+          "Nebelschwaden legen sich über die alten Uhren"
+        ]
+      ]
+    },
+    {
+      "key": "licht_wandel",
+      "name": "Der Angriff auf die Dunkelheit",
+      "era": "Städte im 17. bis 19. Jahrhundert (Gas & Strom)",
+      "shots": [
+        [
+          "Der Wandel begann nicht im Bett, sondern auf den Straßen Europas.",
+          "Laternenanzünder mit langer Stange in der Gasse"
+        ],
+        [
+          "Ab dem späten siebzehnten Jahrhundert installierten Paris und London",
+          "Reihen leuchtender Laternen vertreiben die Nacht"
+        ],
+        [
+          "tausende Straßenlaternen gegen Kriminalität und dunkle Gassen.",
+          "Diebisches Schattenspiel schrumpft im hellen Licht"
+        ],
+        [
+          "Im frühen neunzehnten Jahrhundert eroberte helles Gaslicht die Wohnhäuser.",
+          "Gaswandleuchte strahlt im bürgerlichen Wohnzimmer"
+        ],
+        [
+          "Plötzlich endete der Tag nicht mehr bei Sonnenuntergang.",
+          "Hauptfigur bleibt spät abends lesend wach"
+        ],
+        [
+          "Und im Jahr 1879 veränderte Thomas Edison die menschliche Biologie endgültig.",
+          "Edisons leuchtende Glühbirne strahlt im Labor"
+        ],
+        [
+          "Seine langlebige Glühlampe machte die Nacht endgültig zum zweiten Tag.",
+          "Wolkenkratzer und Straßen strahlen hell in der Nacht"
+        ],
+        [
+          "Du warst nicht mehr gezwungen, um einundzwanzig Uhr schlafen zu gehen.",
+          "Hauptfigur feiert noch um Mitternacht unter Lichtern"
+        ],
+        [
+          "Stattdessen blieben die Menschen oft bis elf Uhr abends oder länger wach.",
+          "Uhrzeiger steht spät auf dreiundzwanzig Uhr"
+        ],
+        [
+          "Doch genau das löste das nächste massive Zeitproblem aus.",
+          "Schockierte Hauptfigur schaut morgens auf den Wecker"
+        ]
+      ]
+    },
+    {
+      "key": "fabrik",
+      "name": "Stechuhr gegen biologische Uhr",
+      "era": "Fabriken und Industrialisierung um 1900",
+      "shots": [
+        [
+          "Die Fabriken der Industrialisierung kannten keine Rücksicht auf den Sonnenstand.",
+          "Riesige Dampfmaschinen und Zahnräder drehen sich"
+        ],
+        [
+          "Wer um elf Uhr abends einschlief, musste punkt sechs Uhr an der Werkbank stehen.",
+          "Müde Arbeiter treten durch schweres Fabriktor"
+        ],
+        [
+          "Für zwei Schlafphasen plus eine zweistündige Pause dazwischen",
+          "Kalenderblätter und Zeitzonen werden eng zusammengedrückt"
+        ],
+        [
+          "reichten sieben Stunden Nachtzeit schlichtweg nicht mehr aus.",
+          "Zu kleine Bettzeit auf einem straffen Stundenrad"
+        ],
+        [
+          "Unter dem Druck der Wecker lernte dein Gehirn,",
+          "Das Gehirn presst zwei Blöcke zu einem Schlaf"
+        ],
+        [
+          "alle Schlafphasen in einen einzigen komprimierten Block zu quetschen.",
+          "Hauptfigur schläft schwer und tief ohne Unterbrechung"
+        ],
+        [
+          "Innerhalb von nur zwei Generationen verschwand die Erinnerung.",
+          "Alte Büchereien werden durch moderne Zeitungen verdrängt"
+        ],
+        [
+          "Wer im zwanzigsten Jahrhundert trotzdem mitten in der Nacht wach wurde,",
+          "Ängstliche Figur sitzt hellwach im modernen Bett"
+        ],
+        [
+          "wurde nicht mehr als normaler Mensch gesehen, sondern als krank.",
+          "Arzt verschreibt Schlaftabletten auf Block"
+        ],
+        [
+          "Die moderne Schlafmedizin taufte das Phänomen Durchschlafstörung.",
+          "Apothekenfläschchen und Medikamente füllen den Tisch"
+        ]
+      ]
+    },
+    {
+      "key": "labor",
+      "name": "Der Beweis aus dem Schlaflabor",
+      "era": "National Institute of Mental Health, 1992",
+      "shots": [
+        [
+          "Lange Zeit dachte die Medizin, dieser zweigeteilte Schlaf sei nur ein Gerücht.",
+          "Wissenschaftler schüttelt zweifelnd den Kopf über Büchern"
+        ],
+        [
+          "Doch im Jahr 1992 führte ein Experiment den unwiderlegbaren biologischen Beweis.",
+          "Modernes Schlaflabor in Washington"
+        ],
+        [
+          "Wir wissen das sicher, weil der Psychiater Thomas Wehr am US-Gesundheitsinstitut",
+          "Dr. Thomas Wehr prüft Testprotokolle im Labor"
+        ],
+        [
+          "eine Gruppe gesunder Freiwilliger einen ganzen Monat lang isolierte.",
+          "Freiwillige beziehen schlichte abgedunkelte Zimmer"
+        ],
+        [
+          "Die einzige strenge Regel in diesem Versuch war das Licht.",
+          "Schalter legt komplette künstliche Beleuchtung lahm"
+        ],
+        [
+          "Vierzehn Stunden pro Tag herrschte im Labor absolute Dunkelheit,",
+          "Schwarzer Lichtvorhang schließt Zimmer komplett ein"
+        ],
+        [
+          "und nur zehn Stunden lang brannte helles Licht.",
+          "Heller Tageslicht-Abschnitt für genau zehn Stunden"
+        ],
+        [
+          "In den ersten Wochen holten die Testpersonen ihren angestauten Schlafmangel auf",
+          "Probanden schlafen zunächst elf Stunden tief nach"
+        ],
+        [
+          "und schliefen bis zu elf Stunden lang durch.",
+          "Kurve zeigt Abbau der modernen Schlafschuld"
+        ],
+        [
+          "Doch ab der vierten Woche geschah etwas Erstaunliches auf den Monitoren.",
+          "Forscher starrt verblüfft auf EEG-Wellen"
+        ],
+        [
+          "Ganz ohne Wecker oder historische Anweisung spaltete sich der Schlaf.",
+          "Zwei Schlafberge auf dem Monitor getrennt durch Pause"
+        ],
+        [
+          "Die Teilnehmer schliefen rund vier Stunden tief ein,",
+          "Erste vier Stunden ruhiger Schlaf auf dem Bett"
+        ],
+        [
+          "wachten mitten in der Nacht für ein bis drei Stunden entspannt auf",
+          "Proband sitzt ruhig und meditiert im Dunkeln"
+        ],
+        [
+          "und fielen dann in einen zweiten vierstündigen Schlaf bis zum Morgen.",
+          "Zweiter Schlaf blockweise bis zum Lichtwechsel"
+        ],
+        [
+          "Bluttests zeigten sogar, warum sich diese Wachphase so friedlich anfühlte.",
+          "Labor-Blutprobe unter sauberer Analyse"
+        ],
+        [
+          "In dieser stillen Stunde schüttete der Körper massenhaft das Ruhehormon Prolaktin aus.",
+          "Ruhige blaue Welle flutet durch das Gehirn"
+        ],
+        [
+          "Ihr Gehirn kehrte einfach in das alte Programm aus der Zeit vor Edison zurück.",
+          "Hauptfigur nickt verstehend angesichts der Uhr"
+        ]
+      ]
+    },
+    {
+      "key": "alltag_erbe",
+      "name": "Warum dich dieses Erbe bis heute einholt",
+      "era": "Renaissance-Medizin 1579 & Moderne",
+      "shots": [
+        [
+          "Trotz dieser klaren Laborwerte hält die moderne Welt am durchgehenden Schlaf fest.",
+          "Hauptfigur blickt zwischen historischem Bett und moderner Stadt"
+        ],
+        [
+          "Jeden Abend wiederholst du genau das Experiment von achtzehnhundertneunundsiebzig.",
+          "Blaues Handylicht leuchtet grell ins Gesicht der Hauptfigur"
+        ],
+        [
+          "Statt Kerzenschein und Glühbirne strahlen heute grelle Displays direkt vor deinen Augen.",
+          "Mehrere leuchtende Monitore und Fernseher im Wohnzimmer"
+        ],
+        [
+          "Dieses helle Licht blockiert am Abend dein Schlafhormon Melatonin.",
+          "Sonne-Signal täuscht dem Gehirn Tag vor"
+        ],
+        [
+          "Du schläfst oft erst gegen dreiundzwanzig oder vierundzwanzig Uhr ein,",
+          "Wecker steht spät in der Nacht vor Müdigkeit"
+        ],
+        [
+          "doch dein Wecker zwingt dich am nächsten Morgen wieder pünktlich heraus.",
+          "Schrill klingelnder Wecker wirft Figur aus dem Bett"
+        ],
+        [
+          "Sobald dein Körper aber am Wochenende oder nach ruhigen Abenden genug Schlaf sammelt,",
+          "Entspannte Figur schläft früher bei gedimmtem Licht ein"
+        ],
+        [
+          "meldet sich dein uralter innerer Takt plötzlich um drei Uhr wieder zu Wort.",
+          "Hauptfigur schaut ruhig auf die Uhr um drei Uhr morgens"
+        ],
+        [
+          "Schon der französische Arzt Laurent Joubert hielt fünfzehnhundertneunundsiebzig schriftlich fest,",
+          "Gelehrter Arzt schreibt fünfzehnhundertneunundsiebzig am Pult"
+        ],
+        [
+          "dass ausgeruhte Paare genau diese ruhige Stunde nach dem ersten Schlaf nutzten.",
+          "Zwei Figuren reden entspannt im warmen Kaminschein"
+        ],
+        [
+          "Für ihn war die wache Pause mitten in der Nacht der erholsamste Teil des Lebens.",
+          "Ruhige Kerzenflamme brennt friedlich in historischer Stube"
+        ],
+        [
+          "Erst die moderne Hektik machte aus einer natürlichen Erholungspause ein Angstthema.",
+          "Großes rotes Ausrufezeichen über schlafloser Figur"
+        ],
+        [
+          "Wer starr auf die Minutenanzeige schaut und Panik schiebt,",
+          "Figur starrt unruhig auf leuchtende Uhr"
+        ],
+        [
+          "setzt sich selbst unter Stress und blockiert den eigenen Übergang in Etappe zwei.",
+          "Stresswellen halten die Figur hellwach"
+        ]
+      ]
+    },
+    {
+      "key": "aufloesung",
+      "name": "Warum nicht alle gleich schlafen",
+      "era": "Jahreszeiten & moderne Schlafforschung",
+      "shots": [
+        [
+          "Schlief wirklich jeder Mensch in der gesamten Geschichte exakt so?",
+          "Zwei Figuren schauen verwundert auf einen Kalender"
+        ],
+        [
+          "Wie stark sich der Schlaf im kurzen Hochsommer aufteilte, ist nicht lückenlos belegt.",
+          "Kurze Sommernacht lässt kaum Dunkelheit übrig"
+        ],
+        [
+          "Sicher ist jedoch: Im Sommer dauerten die Nächte im Norden oft kaum sieben Stunden,",
+          "Kurze blaue Nachtspanne zwischen Abend und Morgen"
+        ],
+        [
+          "sodass viele Menschen auch damals direkt am Stück durchschliefen.",
+          "Sommerliche Strichfigur schläft bis früh"
+        ],
+        [
+          "Erst lange dunkle Winternächte und fehlendes Kunstlicht erzwangen den Zweitakt.",
+          "Schneebedecktes Dorf unter langer Winternacht"
+        ],
+        [
+          "Warum schliefen Menschen früher also in zwei Etappen?",
+          "Hauptfigur zeigt erklärend auf Sonne und Bett"
+        ],
+        [
+          "Weil der Körper lange zwölf bis vierzehn Stunden Dunkelheit intelligent aufteilt.",
+          "Uhr teilt die Nacht sauber in zwei Schlafbögen"
+        ],
+        [
+          "Vier Stunden erste Erholung, eine ruhige Stunde zum Verarbeiten und danach vier weitere Stunden.",
+          "Drei klare Phasen leuchten nacheinander auf"
+        ]
+      ]
+    },
+    {
+      "key": "rueckbezug",
+      "name": "Gelassenheit um drei Uhr morgens",
+      "era": "Heute im Schlafzimmer",
+      "shots": [
+        [
+          "Heute bestimmen Büros, Smartphones und gleißende LEDs unseren Takt.",
+          "Hauptfigur schaltet abends Smartphone rechtzeitig weg"
+        ],
+        [
+          "Wenn du also heute Nacht plötzlich um drei Uhr aufwachst",
+          "Hauptfigur öffnet um drei Uhr ruhig die Augen"
+        ],
+        [
+          "und statt des Weckers nur die stille Dunkelheit um dich spürst:",
+          "Ruhige Mondstrahlen fallen ins moderne Zimmer"
+        ],
+        [
+          "Greif nicht sofort panisch nach dem leuchtenden Handy-Display.",
+          "Hand bleibt ruhig auf der Decke statt zum Handy"
+        ],
+        [
+          "Dein Gehirn ist nicht kaputt, sondern erinnert sich lediglich kurz an ein altes Erbe.",
+          "Hauptfigur blickt gelassen mit Lächeln zur Decke"
+        ],
+        [
+          "Atme ruhig durch, bleib entspannt liegen wie ein Mensch vor fünfhundert Jahren",
+          "Hauptfigur schließt gelassen die Augen für Etappe zwei"
+        ],
+        [
+          "und warte gelassen auf deinen zweiten Schlaf.",
+          "Sanftes Morgenlicht erhellt das Schlafzimmer zum Schluss"
+        ]
+      ]
+    }
+  ]
+}

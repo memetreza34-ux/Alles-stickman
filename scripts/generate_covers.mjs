@@ -1,7 +1,7 @@
 import { runGeneration, getFlowState } from "/Users/arman/flow-mcp/dist/flow.js";
 import { getFlowPage } from "/Users/arman/flow-mcp/dist/chrome.js";
-import { existsSync, mkdirSync, readFileSync } from "node:fs";
-import { join, resolve } from "node:path";
+import { existsSync, mkdirSync, readdirSync, readFileSync } from "node:fs";
+import { extname, join, resolve } from "node:path";
 
 function parseArgs(argv) {
   const args = {};
@@ -72,7 +72,13 @@ async function ensureProjectOpen() {
 
 async function main() {
   console.log(`Generating ${covers.length} Cover Candidates (${aspectRatio}) in ${outDir}...`);
+  let activeRef = refImage;
+  const existingFiles = readdirSync(outDir);
   for (const c of covers) {
+    if (args["skip-existing"] && existingFiles.some((f) => f.startsWith(`${c.stem}.`))) {
+      console.log(`Skipping existing ${c.stem}`);
+      continue;
+    }
     console.log(`\n--- Starting ${c.stem} (${c.id}) ---`);
     await ensureProjectOpen();
     const job = {
@@ -83,7 +89,7 @@ async function main() {
         type: "image",
         max_credits: 25,
         aspect_ratio: aspectRatio,
-        reference_images: refImage ? [refImage] : [],
+        reference_images: activeRef ? [activeRef] : [],
         output_dir: outDir,
         file_stem: c.stem
       },
@@ -93,10 +99,15 @@ async function main() {
     try {
       const results = await runGeneration(job);
       console.log(`Done ${c.stem}:`, results);
+      if (activeRef && !activeRef.startsWith("asset:")) {
+        activeRef = `asset:fm-${job.id}-ref1${extname(activeRef).toLowerCase()}`;
+        console.log(`Cached Flow reference for next items: ${activeRef}`);
+      }
     } catch (err) {
       console.error(`Error generating ${c.stem}:`, err.message);
     }
   }
+  process.exit(0);
 }
 
 main().catch((err) => {

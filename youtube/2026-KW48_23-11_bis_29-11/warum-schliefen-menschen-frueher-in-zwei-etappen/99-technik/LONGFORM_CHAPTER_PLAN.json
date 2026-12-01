@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "status": "PLANNED-ANCHORS",
+  "timingNote": "Nur geschätzte Zeiten; nach echter Tonspur mit Whisper ersetzen.",
+  "sections": [
+    {
+      "id": "hook",
+      "title": "Um drei Uhr wach",
+      "startImage": 1,
+      "endImage": 4,
+      "startAnchor": "Du legst dich abends ins Bett und wachst acht Stunden später wieder auf.",
+      "estimatedStartSeconds": 0,
+      "sceneWorld": "Heute (Schlafzimmer) ↔ Vergangenheit"
+    },
+    {
+      "id": "mythos",
+      "title": "Der Mythos der acht Stunden",
+      "startImage": 5,
+      "endImage": 11,
+      "startAnchor": "Du hörst heute überall dieselbe feste Regel:",
+      "estimatedStartSeconds": 15,
+      "sceneWorld": "Industrielle Gegenwart vs. Vormoderne"
+    },
+    {
+      "id": "problem1",
+      "title": "Lange Winternächte und der erste Schlaf",
+      "startImage": 12,
+      "endImage": 21,
+      "startAnchor": "Stell dir vor, du lebst im siebzehnten Jahrhundert auf dem Land.",
+      "estimatedStartSeconds": 39.8,
+      "sceneWorld": "Winterabend auf dem Land, 17. Jahrhundert"
+    },
+    {
+      "id": "wache",
+      "title": "Die geheimnisvolle Stunde dazwischen",
+      "startImage": 22,
+      "endImage": 36,
+      "startAnchor": "Gegen Mitternacht oder ein Uhr morgens wurdest du wach.",
+      "estimatedStartSeconds": 76.8,
+      "sceneWorld": "Mitternacht bis 2 Uhr, europäische Haushalte"
+    },
+    {
+      "id": "beweise_geschichte",
+      "title": "Über 500 verlorene Belege",
+      "startImage": 37,
+      "endImage": 52,
+      "startAnchor": "Woher wissen wir heute so genau, dass Millionen Menschen so schliefen?",
+      "estimatedStartSeconds": 130.5,
+      "sceneWorld": "Archive, Literatur & Gerichtsakten 1400–1800"
+    },
+    {
+      "id": "licht_wandel",
+      "title": "Der Angriff auf die Dunkelheit",
+      "startImage": 53,
+      "endImage": 62,
+      "startAnchor": "Der Wandel begann nicht im Bett, sondern auf den Straßen Europas.",
+      "estimatedStartSeconds": 192.1,
+      "sceneWorld": "Städte im 17. bis 19. Jahrhundert (Gas & Strom)"
+    },
+    {
+      "id": "fabrik",
+      "title": "Stechuhr gegen biologische Uhr",
+      "startImage": 63,
+      "endImage": 72,
+      "startAnchor": "Die Fabriken der Industrialisierung kannten keine Rücksicht auf den Sonnenstand.",
+      "estimatedStartSeconds": 229.4,
+      "sceneWorld": "Fabriken und Industrialisierung um 1900"
+    },
+    {
+      "id": "labor",
+      "title": "Der Beweis aus dem Schlaflabor",
+      "startImage": 73,
+      "endImage": 89,
+      "startAnchor": "Lange Zeit dachte die Medizin, dieser zweigeteilte Schlaf sei nur ein Gerücht.",
+      "estimatedStartSeconds": 265.4,
+      "sceneWorld": "National Institute of Mental Health, 1992"
+    },
+    {
+      "id": "alltag_erbe",
+      "title": "Warum dich dieses Erbe bis heute einholt",
+      "startImage": 90,
+      "endImage": 103,
+      "startAnchor": "Trotz dieser klaren Laborwerte hält die moderne Welt am durchgehenden Schlaf fest.",
+      "estimatedStartSeconds": 333.4,
+      "sceneWorld": "Renaissance-Medizin 1579 & Moderne"
+    },
+    {
+      "id": "aufloesung",
+      "title": "Warum nicht alle gleich schlafen",
+      "startImage": 104,
+      "endImage": 111,
+      "startAnchor": "Schlief wirklich jeder Mensch in der gesamten Geschichte exakt so?",
+      "estimatedStartSeconds": 394.1,
+      "sceneWorld": "Jahreszeiten & moderne Schlafforschung"
+    },
+    {
+      "id": "rueckbezug",
+      "title": "Gelassenheit um drei Uhr morgens",
+      "startImage": 112,
+      "endImage": 118,
+      "startAnchor": "Heute bestimmen Büros, Smartphones und gleißende LEDs unseren Takt.",
+      "estimatedStartSeconds": 428.3,
+      "sceneWorld": "Heute im Schlafzimmer"
+    }
+  ]
+}

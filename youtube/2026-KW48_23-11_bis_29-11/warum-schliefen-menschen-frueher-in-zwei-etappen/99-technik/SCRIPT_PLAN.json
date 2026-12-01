@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 2,
+  "status": "READY",
+  "structure": [
+    "hook",
+    "setup",
+    "main",
+    "resolution",
+    "closing"
+  ],
+  "sections": [
+    {
+      "id": "hook",
+      "startAnchor": "Du legst dich abends ins Bett und wachst acht Stunden später wieder auf.",
+      "purpose": "Neugier/Kernfrage sofort eröffnen",
+      "hookType": "contrast",
+      "curiosityGap": "Warum schliefen Menschen früher in zwei Etappen statt acht Stunden am Stück?",
+      "titleConnection": "Die Hook-Frage führt direkt zur Titelfrage: Warum schliefen Menschen früher trotzdem jeden Winter in zwei Etappen?",
+      "payoffPromise": "Vor künstlichem Licht teilte der Körper lange Winternächte biologisch in Ersten Schlaf, ruhige Wachstunde (Wache) und Zweiten Schlaf — erst Gaslicht, Glühlampe und Fabriken erzwangen den Acht-Stunden-Block.",
+      "sceneSettingOnly": false
+    },
+    {
+      "id": "setup",
+      "startAnchor": "Du hörst heute überall dieselbe feste Regel:",
+      "purpose": "Nur nötigen Kontext über das moderne Schlaf-Ideal und das Fehlen früher Wecker liefern"
+    },
+    {
+      "id": "main",
+      "startAnchor": "Stell dir vor, du lebst im siebzehnten Jahrhundert auf dem Land.",
+      "purpose": "Historische Entwicklung als Kette von langen Winternächten über die Wache bis zu Edisons Glühlampe und dem NIMH-Laborbeweis 1992"
+    },
+    {
+      "id": "resolution",
+      "startAnchor": "Schlief wirklich jeder Mensch in der gesamten Geschichte exakt so?",
+      "purpose": "Die Hook-Frage differenziert und eindeutig beantworten"
+    },
+    {
+      "id": "closing",
+      "startAnchor": "Heute bestimmen Büros, Smartphones und gleißende LEDs unseren Takt.",
+      "purpose": "Kurzer emotionaler Rückbezug auf die Drei-Uhr-Szene aus dem Hook ohne Abo-Aufruf"
+    }
+  ],
+  "storyEngine": {
+    "openingContrast": {
+      "today": "Du wachst heute um drei Uhr auf und fürchtest sofort eine Schlafstörung.",
+      "past": "Früher war das Wachwerden zwischen erstem und zweitem Schlaf tausende Jahre lang völlig normal.",
+      "anchor": "Doch wenn du nachts um drei Uhr die Decke anstarrst,"
+    },
+    "stakes": "Wer heute nachts wach wird, quält sich mit Sorgen über Schlafstörungen und greift zu Medikamenten – obwohl das eigene Gehirn nur einem tief verankerten biologischen Erbe folgt.",
+    "escalation": [
+      {
+        "problem": "Früher wurde es im Winter schon um 16 Uhr dunkel und Kerzen waren zu teuer für den ganzen Abend.",
+        "solution": "Menschen gingen früh zu Bett und fielen in den tiefen ersten Schlaf bis gegen Mitternacht.",
+        "anchor": "Stell dir vor, du lebst im siebzehnten Jahrhundert auf dem Land."
+      },
+      {
+        "problem": "Nach rund vier Stunden ersten Schlafs wachte der Körper mitten in der langen dunklen Nacht von selbst auf.",
+        "solution": "Die Menschheit nutzte ein bis zwei Stunden ruhiger Wachheit („Die Wache“) zum Nachlegen, Reden, Beten oder Träume teilen, bevor der zweite Schlaf folgte.",
+        "anchor": "Gegen Mitternacht oder ein Uhr morgens wurdest du wach."
+      },
+      {
+        "problem": "Straßenlaternen, Gaslicht und Thomas Edisons Glühlampe von 1879 machten die Nacht plötzlich hell bis spät abends.",
+        "solution": "Menschen gingen deutlich später schlafen – doch die Stechuhr der Fabriken zwang sie punkt sechs Uhr wieder heraus.",
+        "anchor": "Der Wandel begann nicht im Bett, sondern auf den Straßen Europas."
+      },
+      {
+        "problem": "Sieben Stunden Restzeit reichten nicht mehr für zwei Etappen plus eine zweistündige Pause dazwischen.",
+        "solution": "Das Gehirn presste den Schlaf in einen einzigen Acht-Stunden-Block – und jeder nächtliche Aufwacher galt fortan als krank (Insomnie).",
+        "anchor": "Die Fabriken der Industrialisierung kannten keine Rücksicht auf den Sonnenstand."
+      }
+    ],
+    "evidence": [
+      {
+        "anchor": "Der US-Forscher Roger Ekirch von der Virginia Tech Universität",
+        "source": "https://en.wikipedia.org/wiki/A._Roger_Ekirch"
+      },
+      {
+        "anchor": "Im Jahr 1553 veröffentlichte der Engländer William Baldwin",
+        "source": "https://en.wikipedia.org/wiki/Biphasic_and_polyphasic_sleep"
+      },
+      {
+        "anchor": "Und im Jahr 1879 veränderte Thomas Edison die menschliche Biologie endgültig.",
+        "source": "https://en.wikipedia.org/wiki/Thomas_Edison"
+      },
+      {
+        "anchor": "Wir wissen das sicher, weil der Psychiater Thomas Wehr am US-Gesundheitsinstitut",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/10607034/"
+      }
+    ],
+    "callback": {
+      "anchor": "Wenn du also heute Nacht plötzlich um drei Uhr aufwachst",
+      "callsBackTo": "Doch wenn du nachts um drei Uhr die Decke anstarrst,"
+    }
+  }
+}

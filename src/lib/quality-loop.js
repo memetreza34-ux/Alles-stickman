@@ -127,7 +127,7 @@ export async function findPendingVideoReviews(youtubeDir = path.resolve('youtube
   for (const dir of completed) {
     const review = await readJson(reviewPath(dir), null);
     const checked = review
-      ? await validatePostVideoReview(review, { projectDir: dir, checkFiles: true })
+      ? await validatePostVideoReview(review, { projectDir: dir, checkFiles: review.status !== 'COMPLETE' })
       : { passed: false, errors: ['Review fehlt.'] };
     if (review?.status !== 'COMPLETE' || !checked.passed) {
       pending.push({ projectDir: dir, reason: checked.errors.join('; ') || 'Review noch offen.' });

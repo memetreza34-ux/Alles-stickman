@@ -1,0 +1,616 @@
+ALLES STICKMAN — ONE COMPLETE GOOGLE FLOW PROMPT
+Topic: Warum schliefen Menschen früher in zwei Etappen?
+Output: 118 separate 16:9 editorial illustrations. DO NOT start until instructions are understood.
+
+THIS PROMPT IS SELF-CONTAINED. The full illustrator style, character model sheet image request, historical context, 3 cover prompts, ALL 118 scene briefs and quality instructions are directly included here. Do not ask for GitHub, other files, batches, an additional prompt, the voice script or any further uploads. Do not invent images, ZIPs or attachments.
+
+PRODUCTION VS. PICTURE: Scene identifiers, numbering, filenames, internal metadata and all headings below are ONLY workflow instructions. Never put any of them into generated image pixels or send them as image content. To make EACH image, pass the entire STYLE BLOCK, PEOPLE BLOCK, optional MAIN CHARACTER line, the individual SCENE description, the CAMERA direction and the TEXT RULE. Repeat the complete style/people rules on every request. Every numbered scene must be a SEPARATE PNG, not a contact sheet.
+
+STYLE BLOCK (include with EVERY scene):
+Hand-drawn 2D editorial cartoon illustration in 16:9 widescreen. Confident dark charcoal ink outlines with a slightly irregular hand-inked feel, clean flat color fills, soft selective shading and warm natural colors chosen for the scene. Simple believable objects and settings, one clear main subject, uncluttered background, strong silhouettes that read instantly on a phone screen. Every image looks drawn by the same illustrator with the same line weight.
+
+PEOPLE BLOCK (include with EVERY scene):
+Every person is a simple stick figure built the same way in every era and culture: round white head, two black dot eyes, expressive eyebrows, small simple mouth, thin black stick arms and legs, simple round hand ends without detailed fingers. Hair, clothing and props show era and culture, but body and face construction never change. Never draw realistic, semi-realistic, anatomically detailed or 3D people, faces or hands.
+
+MAIN CHARACTER (include only in scenes calling for the guide):
+the channel's recurring guide: a curious, expressive stick figure who always wears a small red scarf
+All people, regardless of culture or century, use exactly the same simple stick construction. Historical figures only differ via clothing, hair or props. No realistic faces or hands.
+
+TEXT RULE:
+No text, letters, numbers, labels, signs, captions, logos or watermarks anywhere in the image.
+No pseudo-letters, English captions, production file numbers, or tiny labels. The video editor will add any exact German labels and figures afterwards.
+
+WORLD CONTINUITY:
+Locations and environments: Hand-drawn 2D ink editorial cartoon world linking modern bedrooms with pre-industrial candlelit cottages, historic libraries, Victorian gaslit streets, and a 1992 sleep laboratory.
+Climate and seasons: Transitions intentionally across dark winter nights and bright artificial evenings as driven by the script.
+Historical periods: Spans antiquity, Renaissance (1553), 17th-century rural winter nights, 19th-century industrialization (1879), and 1992/modern sleep science.
+Colors and mood: Warm candle/hearth amber versus cool midnight indigo darkness and crisp clean laboratory/modern contrast.
+Allowed intentional changes: Era costume and lighting shift cleanly between modern bedroom, 17th-century cottage, Victorian streetlights, factory floor, and 1992 NIMH sleep lab. | Color temperature warms for hearth/candle scenes and cools for midnight wakefulness and clinical settings.
+Avoid: Breaking the recurring stick-figure anatomy or giving characters realistic fingers/proportions. | Modern electric bulbs appearing inside pre-industrial 17th-century bedrooms. | Any text, labels, numbers, or filenames inside generated AI illustrations.
+Match local continuity between adjacent frames; historical changes between chapters are intentional. Each image should communicate ONE useful idea instantly at phone size. Vary close-ups, cutaways, maps, comparisons and scale; no formulaic repeated character poses or decorative crowds.
+
+CHARACTER MODEL SHEET: channel/style-sheet/FIGURENBLATT_PROMPT.txt is fully embedded below, NOT an external dependency. Unless an approved matching sheet is available in this conversation, produce it first. Check its five poses, small red scarf, stick hands and no writing. Repeat failed attempts only up to five times. Keep the accepted sheet as hauptfigur.png OUTSIDE the video image set. Use it as the primary character reference template together with the chosen cover (see AFTER COVER SELECTION below).
+▼▼▼ PROMPT START ▼▼▼
+Character model sheet for a recurring YouTube explainer character in 16:9 widescreen on a plain warm off-white background. Hand-drawn 2D editorial cartoon style: confident dark charcoal ink outlines with a slightly irregular hand-inked feel, flat colors and soft selective shading.
+
+The character is a simple stick figure: round white head, two black dot eyes, expressive eyebrows, small simple mouth, thin black stick arms and legs, simple round hand ends without fingers, and a small red scarf tied around the neck.
+
+Show this same character five times in one row, evenly spaced, full body and the same size: front view neutral, side view walking, three-quarter view curious, front view surprised, front view worried. Head shape, line weight, proportions and scarf color are identical in all five poses.
+
+No text, letters, numbers, labels, logos or watermarks anywhere in the image.
+▲▲▲ PROMPT ENDE ▲▲▲
+
+COVER CANDIDATES — GENERATE EXACTLY THREE DISTINCT IMAGES:
+One big expressive stick-figure face and one important story object, readable on a phone. Bright contrast, top area quiet for later headline. Do not place text into the image.
+COVER A — temporarily save as TEMP_COVER_A.png
+▼▼▼ PROMPT START ▼▼▼
+STYLE: Hand-drawn 2D editorial cartoon illustration in 16:9 widescreen. Confident dark charcoal ink outlines with a slightly irregular hand-inked feel, clean flat color fills, soft selective shading and warm natural colors chosen for the scene. Simple believable objects and settings, one clear main subject, uncluttered background, strong silhouettes that read instantly on a phone screen. Every image looks drawn by the same illustrator with the same line weight. Bright, saturated colors and very high contrast for a YouTube thumbnail.
+
+PEOPLE: Every person is a simple stick figure built the same way in every era and culture: round white head, two black dot eyes, expressive eyebrows, small simple mouth, thin black stick arms and legs, simple round hand ends without detailed fingers. Hair, clothing and props show era and culture, but body and face construction never change. Never draw realistic, semi-realistic, anatomically detailed or 3D people, faces or hands.
+
+MAIN CHARACTER: the channel's recurring guide: a curious, expressive stick figure who always wears a small red scarf
+
+SCENE: Close-up terrified-and-shocked red-scarf stick figure sitting wide-eyed upright in an antique wooden bed at 3 AM while a giant glowing moon shines through a window and a bright candle burns, top third calm and dark for title text.
+
+CAMERA: One big stick-figure face with a strong, instantly readable emotion fills about 40 percent of the frame, plus one clear story object. Simple background. Keep the top third calm and empty for a headline that is added later.
+
+TEXT: No text, letters, numbers, labels, signs, captions, logos or watermarks anywhere in the image.
+▲▲▲ PROMPT ENDE ▲▲▲
+
+COVER B — temporarily save as TEMP_COVER_B.png
+▼▼▼ PROMPT START ▼▼▼
+STYLE: Hand-drawn 2D editorial cartoon illustration in 16:9 widescreen. Confident dark charcoal ink outlines with a slightly irregular hand-inked feel, clean flat color fills, soft selective shading and warm natural colors chosen for the scene. Simple believable objects and settings, one clear main subject, uncluttered background, strong silhouettes that read instantly on a phone screen. Every image looks drawn by the same illustrator with the same line weight. Bright, saturated colors and very high contrast for a YouTube thumbnail.
+
+PEOPLE: Every person is a simple stick figure built the same way in every era and culture: round white head, two black dot eyes, expressive eyebrows, small simple mouth, thin black stick arms and legs, simple round hand ends without detailed fingers. Hair, clothing and props show era and culture, but body and face construction never change. Never draw realistic, semi-realistic, anatomically detailed or 3D people, faces or hands.
+
+MAIN CHARACTER: the channel's recurring guide: a curious, expressive stick figure who always wears a small red scarf
+
+SCENE: A red-scarf stick figure sits up amazed inside a candlelit medieval wooden bedroom divided in half between sleeping villagers on one side and waking villagers sipping tea by embers on the other, clean top third for title.
+
+CAMERA: One big stick-figure face with a strong, instantly readable emotion fills about 40 percent of the frame, plus one clear story object. Simple background. Keep the top third calm and empty for a headline that is added later.
+
+TEXT: No text, letters, numbers, labels, signs, captions, logos or watermarks anywhere in the image.
+▲▲▲ PROMPT ENDE ▲▲▲
+
+COVER C — temporarily save as TEMP_COVER_C.png
+▼▼▼ PROMPT START ▼▼▼
+STYLE: Hand-drawn 2D editorial cartoon illustration in 16:9 widescreen. Confident dark charcoal ink outlines with a slightly irregular hand-inked feel, clean flat color fills, soft selective shading and warm natural colors chosen for the scene. Simple believable objects and settings, one clear main subject, uncluttered background, strong silhouettes that read instantly on a phone screen. Every image looks drawn by the same illustrator with the same line weight. Bright, saturated colors and very high contrast for a YouTube thumbnail.
+
+PEOPLE: Every person is a simple stick figure built the same way in every era and culture: round white head, two black dot eyes, expressive eyebrows, small simple mouth, thin black stick arms and legs, simple round hand ends without detailed fingers. Hair, clothing and props show era and culture, but body and face construction never change. Never draw realistic, semi-realistic, anatomically detailed or 3D people, faces or hands.
+
+MAIN CHARACTER: the channel's recurring guide: a curious, expressive stick figure who always wears a small red scarf
+
+SCENE: Extreme close-up of the red-scarf stick figure staring bewildered at a glowing historic pocket watch and a flickering tallow candle in pitch black night, stark warm-versus-cool contrast, empty calm top third.
+
+CAMERA: One big stick-figure face with a strong, instantly readable emotion fills about 40 percent of the frame, plus one clear story object. Simple background. Keep the top third calm and empty for a headline that is added later.
+
+TEXT: No text, letters, numbers, labels, signs, captions, logos or watermarks anywhere in the image.
+▲▲▲ PROMPT ENDE ▲▲▲
+
+STOP AFTER THREE COVER IMAGES: Show A/B/C, ask the user to choose, then HARD STOP. Never assume their choice, never generate scene images before selection and never claim an image was generated if tools are not available.
+
+AFTER COVER SELECTION:
+Save the selected image separately as 00-bildprompts/thumbnail-source.png. This is thumbnail-only, NOT Bild 01. Generate Bild 01.png independently from SCENE 01 (it must match the spoken opening). Discard losing covers from final set.
+CRITICAL REFERENCE RULE: For all following video scene images, use BOTH the generated Character Model Sheet (hauptfigur.png) AND the chosen Cover as visual reference templates (Vorlagen). The Character Sheet locks in the stick figure anatomy and red scarf; the chosen Cover locks in the artistic style, line weight, lighting and atmosphere. Discard the two losing covers immediately.
+
+AUTOMATIC 5-IMAGE SEQUENCE, AFTER COVER CHOICE:
+Generate precisely 118 numbered video images in order; images to CREATE after choice start at 01 and end at 118. The batches are Bild 01–05, Bild 06–10, Bild 11–15, Bild 16–20, Bild 21–25, Bild 26–30, Bild 31–35, Bild 36–40, Bild 41–45, Bild 46–50, Bild 51–55, Bild 56–60, Bild 61–65, Bild 66–70, Bild 71–75, Bild 76–80, Bild 81–85, Bild 86–90, Bild 91–95, Bild 96–100, Bild 101–105, Bild 106–110, Bild 111–115, Bild 116–118. No new questions, no need for WEITER, no external files. One image per scene. Interpret camera instructions: close-up = large detail, medium = character and prop, wide = useful environment, top-down = spatial geometry, cutaway = inner mechanism, split = intentional two-part comparison. Any given scene is a content guide, not a caption to draw.
+
+ALL 118 SCENE BRIEFS (COMPLETE):
+SCENE 01 — output Bild 01.png
+SCENE: The red-scarf stick figure stretches comfortably in a modern bed beside an alarm clock under soft warm morning light.
+CAMERA: medium
+MAIN CHARACTER: the channel's recurring guide: a curious, expressive stick figure who always wears a small red scarf
+
+SCENE 02 — output Bild 02.png
+SCENE: Close-up of the red-scarf stick figure staring wide-eyed at the ceiling in a dark modern bedroom at midnight.
+CAMERA: close-up
+MAIN CHARACTER: the channel's recurring guide: a curious, expressive stick figure who always wears a small red scarf
+
+SCENE 03 — output Bild 03.png
+SCENE: Close-up of the red-scarf stick figure sitting worried on the bed edge glancing at a glowing phone screen.
+CAMERA: close-up
+MAIN CHARACTER: the channel's recurring guide: a curious, expressive stick figure who always wears a small red scarf
+
+SCENE 04 — output Bild 04.png
+SCENE: Split composition showing two peaceful sleeping stick figure scenes separated by a glowing candlelit midnight pause.
+CAMERA: split
+MAIN CHARACTER: the channel's recurring guide: a curious, expressive stick figure who always wears a small red scarf
+
+SCENE 05 — output Bild 05.png
+SCENE: The red-scarf stick figure stands beside a huge stylized wall clock with bright tidy pillows stacked neatly behind.
+CAMERA: medium
+MAIN CHARACTER: the channel's recurring guide: a curious, expressive stick figure who always wears a small red scarf
+
+SCENE 06 — output Bild 06.png
+SCENE: The red-scarf stick figure points cheerfully at a clean single horizontal bar spanning across a wall chart with a moon and sun.
+CAMERA: medium
+MAIN CHARACTER: the channel's recurring guide: a curious, expressive stick figure who always wears a small red scarf
+
+SCENE 07 — output Bild 07.png
+SCENE: Close-up of a groggy stick figure slumping over a mug of black coffee under harsh white morning ceiling light.
+CAMERA: close-up
+
+SCENE 08 — output Bild 08.png
+SCENE: Wide historical illustration of brick factories with smoking chimneys towering over rows of identical small cottages at dusk.
+CAMERA: wide
+
+SCENE 09 — output Bild 09.png
+SCENE: Wide panoramic drawing of an old stone village winding down beneath a deep starry indigo sky with cooking smoke fading.
+CAMERA: wide
+
+SCENE 10 — output Bild 10.png
+SCENE: Wide landscape showing the golden sun dipping behind dark rolling hills as tiny stick-figure villagers walk home.
+CAMERA: wide
+
+SCENE 11 — output Bild 11.png
+SCENE: Top-down atmospheric view of a silent village completely unlit except for one tiny orange hearth glow inside a hut.
+CAMERA: top-down
+
+SCENE 12 — output Bild 12.png
+SCENE: The red-scarf stick figure in simple rough linen clothing stands beside a modest wooden farmhouse as evening shadows grow long.
+CAMERA: medium
+MAIN CHARACTER: the channel's recurring guide: a curious, expressive stick figure who always wears a small red scarf
+
+SCENE 13 — output Bild 13.png
+SCENE: Wide shot of empty muddy village paths at dusk as cold blue winter darkness settles rapidly over wooden roofs.
+CAMERA: wide
+
+SCENE 14 — output Bild 14.png
+SCENE: Close-up of a single sputtering tallow candle in a brass holder casting a tiny flickering pool of warm light.
+CAMERA: close-up
+
+SCENE 15 — output Bild 15.png
+SCENE: Close-up of an antique earthenware oil lamp going dim as a thin curl of dark smoke drifts upward.
+CAMERA: close-up
+
+SCENE 16 — output Bild 16.png
+SCENE: The red-scarf stick figure shrugs helplessly inside a dark cottage doorway as icy moonlight falls across the floor.
+CAMERA: medium
+MAIN CHARACTER: the channel's recurring guide: a curious, expressive stick figure who always wears a small red scarf
+
+SCENE 17 — output Bild 17.png
+SCENE: The red-scarf stick figure climbs under a heavy patched wool quilt onto a rustic straw-filled wooden bed.
+CAMERA: medium
+MAIN CHARACTER: the channel's recurring guide: a curious, expressive stick figure who always wears a small red scarf
+
+SCENE 18 — output Bild 18.png
+SCENE: Close-up of the red-scarf stick figure fast asleep on a coarse linen pillow, expression calm and deeply relaxed.
+CAMERA: close-up
+MAIN CHARACTER: the channel's recurring guide: a curious, expressive stick figure who always wears a small red scarf
+
+SCENE 19 — output Bild 19.png
+SCENE: Medium shot of sleeping villagers inside a darkened room under a starry night sky glimpsed through a tiny shuttered window.
+CAMERA: medium
+
+SCENE 20 — output Bild 20.png
+SCENE: Wide night view of crescent moon and constellations gliding smoothly above a quiet thatched village roof.
+CAMERA: wide
+
+SCENE 21 — output Bild 21.png
+SCENE: Close-up of the red-scarf stick figure peacefully opening both eyes in the silent dark room without any alarm.
+CAMERA: close-up
+MAIN CHARACTER: the channel's recurring guide: a curious, expressive stick figure who always wears a small red scarf
+
+SCENE 22 — output Bild 22.png
+SCENE: Wide atmospheric view of a quiet medieval town square under a pale moon while a dark stone church tower looms silently.
+CAMERA: wide
+
+SCENE 23 — output Bild 23.png
+SCENE: The red-scarf stick figure sits calmly upright in bed with relaxed eyebrows and a serene quiet smile.
+CAMERA: medium
+MAIN CHARACTER: the channel's recurring guide: a curious, expressive stick figure who always wears a small red scarf
+
+SCENE 24 — output Bild 24.png
+SCENE: Close-up of a wooden-framed hourglass glowing softly in faint hearth light on a rough oak table.
+CAMERA: close-up
+
+SCENE 25 — output Bild 25.png
+SCENE: The red-scarf stick figure stretches its arms gently while sitting on the edge of the wooden bed bathed in silver moonlight.
+CAMERA: medium
+MAIN CHARACTER: the channel's recurring guide: a curious, expressive stick figure who always wears a small red scarf
+
+SCENE 26 — output Bild 26.png
+SCENE: Medium shot of red-orange embers glowing gently inside a stone cottage fireplace while shadows dance calmly.
+CAMERA: medium
+
+SCENE 27 — output Bild 27.png
+SCENE: A stick figure kneels softly beside the stone hearth, placing a small log onto warm orange glowing coals.
+CAMERA: medium
+
+SCENE 28 — output Bild 28.png
+SCENE: Close-up of the red-scarf stick figure sipping warm tea slowly from a thick handmade clay mug in peaceful silence.
+CAMERA: close-up
+MAIN CHARACTER: the channel's recurring guide: a curious, expressive stick figure who always wears a small red scarf
+
+SCENE 29 — output Bild 29.png
+SCENE: A stick figure sits peacefully on a wooden stool beside a small frosted window, gazing calmly up at bright stars.
+CAMERA: medium
+
+SCENE 30 — output Bild 30.png
+SCENE: Two stick figures sit propped against pillows in a wide timber bed, chatting warmly with gentle relaxed gestures.
+CAMERA: medium
+
+SCENE 31 — output Bild 31.png
+SCENE: Cutaway illustration showing a soft floating dream cloud of hills and birds hovering lightly above two resting stick figures.
+CAMERA: cutaway
+
+SCENE 32 — output Bild 32.png
+SCENE: A stick figure apothecary in a dark coat points earnestly at a thick rolled parchment scroll by warm candlelight.
+CAMERA: medium
+
+SCENE 33 — output Bild 33.png
+SCENE: Warm, gentle medium illustration of two stick figures sitting peacefully together by soft glowing embers.
+CAMERA: medium
+
+SCENE 34 — output Bild 34.png
+SCENE: Wide night shot of a lone stick figure carrying a tiny tin lantern along a quiet cobbled lane between timber cottages.
+CAMERA: wide
+
+SCENE 35 — output Bild 35.png
+SCENE: Close-up of the red-scarf stick figure giving a soft peaceful yawn as eyelids grow heavy once more.
+CAMERA: close-up
+MAIN CHARACTER: the channel's recurring guide: a curious, expressive stick figure who always wears a small red scarf
+
+SCENE 36 — output Bild 36.png
+SCENE: Wide shot of the room warming slowly with pale pink dawn light streaking through wooden window cracks while the figure sleeps.
+CAMERA: wide
+
+SCENE 37 — output Bild 37.png
+SCENE: The red-scarf stick figure stands tiny in front of towering wooden archive shelves packed with dusty leather-bound books.
+CAMERA: wide
+MAIN CHARACTER: the channel's recurring guide: a curious, expressive stick figure who always wears a small red scarf
+
+SCENE 38 — output Bild 38.png
+SCENE: Medium shot of a stick figure historian wearing round spectacles leaning carefully over faded handwritten diaries on a desk.
+CAMERA: medium
+
+SCENE 39 — output Bild 39.png
+SCENE: Close-up of the historian stick figure writing brisk notes beside tall stacks of aged parchment ledgers.
+CAMERA: close-up
+
+SCENE 40 — output Bild 40.png
+SCENE: Medium shot showing dozens of old leather books bristling with bright paper bookmarks across a long library table.
+CAMERA: medium
+
+SCENE 41 — output Bild 41.png
+SCENE: Close-up of an open sepia diary page showing delicate hand-inked decorative curls and old script lines without readable text.
+CAMERA: close-up
+
+SCENE 42 — output Bild 42.png
+SCENE: A stick figure calmly slices fresh bread at a sunny wooden kitchen table, completely natural and unhurried.
+CAMERA: medium
+
+SCENE 43 — output Bild 43.png
+SCENE: Wide historic scene of an ancient Greek portico at night beside terracotta amphorae and a resting marble scroll.
+CAMERA: wide
+
+SCENE 44 — output Bild 44.png
+SCENE: Medium shot of an early wooden printing press inside a candlelit London workshop stacked with freshly printed paper sheets.
+CAMERA: medium
+
+SCENE 45 — output Bild 45.png
+SCENE: Close-up of a rustic cloth-bound Renaissance book featuring a striking hand-inked silhouette of a black cat on the cover.
+CAMERA: close-up
+
+SCENE 46 — output Bild 46.png
+SCENE: A stick figure wearing Renaissance tunic wakes up calmly in a shadowed four-poster wooden bed.
+CAMERA: medium
+
+SCENE 47 — output Bild 47.png
+SCENE: Two stick figures in nightcaps converse quietly across two wooden beds inside a dark stone bedchamber.
+CAMERA: medium
+
+SCENE 48 — output Bild 48.png
+SCENE: Wide twilight view of rolling Spanish hills with historic windmills silhouetted against deep dusk sky and stars.
+CAMERA: wide
+
+SCENE 49 — output Bild 49.png
+SCENE: A stick figure knight in simple tin armor sits up blinking calmly beside a leaning lance inside an inn room.
+CAMERA: medium
+
+SCENE 50 — output Bild 50.png
+SCENE: Wide shot of an oak-paneled courtroom where stick figures listen closely to a witness standing beside a wooden rail.
+CAMERA: wide
+
+SCENE 51 — output Bild 51.png
+SCENE: Close-up of a witness stick figure holding one hand up sincerely while speaking to a wigged stick figure judge.
+CAMERA: close-up
+
+SCENE 52 — output Bild 52.png
+SCENE: The red-scarf stick figure stares puzzled at an antique brass pocket watch whose hands spin backward into mist.
+CAMERA: medium
+MAIN CHARACTER: the channel's recurring guide: a curious, expressive stick figure who always wears a small red scarf
+
+SCENE 53 — output Bild 53.png
+SCENE: Wide cobbled street in 17th-century Paris where a stick figure lamplighter lights a tall hanging oil street lamp at dusk.
+CAMERA: wide
+
+SCENE 54 — output Bild 54.png
+SCENE: Wide perspective shot along a grand rainy European avenue illuminated by glowing yellow iron lanterns on both sides.
+CAMERA: wide
+
+SCENE 55 — output Bild 55.png
+SCENE: Medium shot of bright lantern cones washing over wet cobblestones, illuminating dark alleyways that were once pitch black.
+CAMERA: medium
+
+SCENE 56 — output Bild 56.png
+SCENE: Medium interior of an ornate Victorian sitting room bathed in strong bright warm light from twin brass gas wall sconces.
+CAMERA: medium
+
+SCENE 57 — output Bild 57.png
+SCENE: The red-scarf stick figure reads comfortably in a plush armchair near a blazing chandelier while a window shows black night.
+CAMERA: medium
+MAIN CHARACTER: the channel's recurring guide: a curious, expressive stick figure who always wears a small red scarf
+
+SCENE 58 — output Bild 58.png
+SCENE: Close-up of an early glowing filament glass light bulb radiating bright golden rays inside a dark wooden laboratory.
+CAMERA: close-up
+
+SCENE 59 — output Bild 59.png
+SCENE: Wide skyline of a bustling turn-of-the-century city brightly lit by hundreds of glowing electric windows and streetcars.
+CAMERA: wide
+
+SCENE 60 — output Bild 60.png
+SCENE: The red-scarf stick figure chats merrily with friends inside a brightly lit evening café under hanging electric lamps.
+CAMERA: medium
+MAIN CHARACTER: the channel's recurring guide: a curious, expressive stick figure who always wears a small red scarf
+
+SCENE 61 — output Bild 61.png
+SCENE: Close-up of an antique mantel clock pointing late toward eleven while bright artificial ceiling light floods the wallpaper.
+CAMERA: close-up
+
+SCENE 62 — output Bild 62.png
+SCENE: The red-scarf stick figure gasps at a clanging twin-bell alarm clock ringing sharply in early gray dawn.
+CAMERA: close-up
+MAIN CHARACTER: the channel's recurring guide: a curious, expressive stick figure who always wears a small red scarf
+
+SCENE 63 — output Bild 63.png
+SCENE: Wide dramatic shot of giant spinning iron gears and belching steam pistons inside a towering industrial factory hall.
+CAMERA: wide
+
+SCENE 64 — output Bild 64.png
+SCENE: Wide morning line of tired stick figure workers in caps walking slowly through a tall iron factory gate under gray smoke.
+CAMERA: wide
+
+SCENE 65 — output Bild 65.png
+SCENE: Cutaway visual showing two four-hour dark blue blocks being crushed violently together inside a tight mechanical vice.
+CAMERA: cutaway
+
+SCENE 66 — output Bild 66.png
+SCENE: Close-up of a circular 24-hour dial where the dark sleeping wedge shrinks tightly between late evening and early dawn.
+CAMERA: close-up
+
+SCENE 67 — output Bild 67.png
+SCENE: Cutaway diagram style illustration of a stick figure head as two sleeping halves squeeze tightly into one solid rest bar.
+CAMERA: cutaway
+
+SCENE 68 — output Bild 68.png
+SCENE: The red-scarf stick figure lies completely motionless under heavy blankets, sleeping deeply from sheer daytime exhaustion.
+CAMERA: medium
+MAIN CHARACTER: the channel's recurring guide: a curious, expressive stick figure who always wears a small red scarf
+
+SCENE 69 — output Bild 69.png
+SCENE: Medium view showing antique dusty volumes tucked into a shadowy attic corner while crisp modern newspapers stack in sunlight.
+CAMERA: medium
+
+SCENE 70 — output Bild 70.png
+SCENE: Close-up of the red-scarf stick figure trembling slightly while staring wide-eyed at glowing red alarm clock digits at night.
+CAMERA: close-up
+MAIN CHARACTER: the channel's recurring guide: a curious, expressive stick figure who always wears a small red scarf
+
+SCENE 71 — output Bild 71.png
+SCENE: Medium shot of a stern stick figure doctor in a crisp white lab coat writing a prescription next to pill bottles.
+CAMERA: medium
+
+SCENE 72 — output Bild 72.png
+SCENE: Close-up of small brown medicine bottles and blister packs lined neatly across a cold clinical metal desk.
+CAMERA: close-up
+
+SCENE 73 — output Bild 73.png
+SCENE: A skeptical stick figure scientist in a white lab coat shakes his head beside dusty history books and medical charts.
+CAMERA: medium
+
+SCENE 74 — output Bild 74.png
+SCENE: Wide clean illustration of a 1990s sleep research clinic laboratory in Maryland with monitoring screens and quiet bedrooms.
+CAMERA: wide
+
+SCENE 75 — output Bild 75.png
+SCENE: Medium shot of Dr. Thomas Wehr, depicted as a stick figure scientist with glasses, reviewing sleep wave printouts.
+CAMERA: medium
+
+SCENE 76 — output Bild 76.png
+SCENE: Wide shot of cheerful stick figure volunteers entering sleek, windowless laboratory bedrooms under soft researcher guidance.
+CAMERA: wide
+
+SCENE 77 — output Bild 77.png
+SCENE: Close-up of a stick figure hand snapping an industrial wall breaker switch cleanly down into darkness.
+CAMERA: close-up
+
+SCENE 78 — output Bild 78.png
+SCENE: Medium shot of a volunteer resting inside a completely pitch-black quiet room with zero screens, lamps, or clocks.
+CAMERA: medium
+
+SCENE 79 — output Bild 79.png
+SCENE: Split panel showing ten hours of bright warm indoor light on the left and fourteen hours of cool dark starlight on the right.
+CAMERA: split
+
+SCENE 80 — output Bild 80.png
+SCENE: A volunteer stick figure sleeps deeply for many hours beneath a monitoring cap while gentle wave traces scroll smoothly.
+CAMERA: medium
+
+SCENE 81 — output Bild 81.png
+SCENE: Close-up of a clean clinical clipboard chart displaying high bars shrinking down over three successive weeks.
+CAMERA: close-up
+
+SCENE 82 — output Bild 82.png
+SCENE: Close-up of the scientist stick figure leaning forward in astonishment as green EEG waveform lines split into two arcs.
+CAMERA: close-up
+
+SCENE 83 — output Bild 83.png
+SCENE: Cutaway diagram showing two calm curved sleep hills separated by a clear flat valley glowing softly in the center.
+CAMERA: cutaway
+
+SCENE 84 — output Bild 84.png
+SCENE: A volunteer stick figure sleeps peacefully during the first dark hours inside the quiet laboratory bedroom.
+CAMERA: medium
+
+SCENE 85 — output Bild 85.png
+SCENE: The volunteer sits cross-legged and utterly peaceful on the bed during a silent hour of dark calm wakefulness.
+CAMERA: medium
+MAIN CHARACTER: the channel's recurring guide: a curious, expressive stick figure who always wears a small red scarf
+
+SCENE 86 — output Bild 86.png
+SCENE: Close-up of the relaxed volunteer drifting gently back down onto the pillow for the second sleep block.
+CAMERA: close-up
+
+SCENE 87 — output Bild 87.png
+SCENE: Close-up of tidy glass test tubes spinning gently inside a bright laboratory centrifuge under clinical illumination.
+CAMERA: close-up
+
+SCENE 88 — output Bild 88.png
+SCENE: Cutaway illustration of a calm stick figure head glowing softly with soothing pale blue soothing ripples of tranquility.
+CAMERA: cutaway
+
+SCENE 89 — output Bild 89.png
+SCENE: The red-scarf stick figure nods thoughtfully while comparing a flickering tallow candle to a modern light bulb.
+CAMERA: medium
+MAIN CHARACTER: the channel's recurring guide: a curious, expressive stick figure who always wears a small red scarf
+
+SCENE 90 — output Bild 90.png
+SCENE: Split panel contrasting a peaceful medieval candlelit village against a glowing neon modern city street at night.
+CAMERA: split
+MAIN CHARACTER: the channel's recurring guide: a curious, expressive stick figure who always wears a small red scarf
+
+SCENE 91 — output Bild 91.png
+SCENE: Close-up of the red-scarf stick figure illuminated sharply by a bright glowing smartphone screen inside a dim bedroom.
+CAMERA: close-up
+MAIN CHARACTER: the channel's recurring guide: a curious, expressive stick figure who always wears a small red scarf
+
+SCENE 92 — output Bild 92.png
+SCENE: Medium shot of a stick figure sitting late on a sofa surrounded by a bright television, tablet, and smartphone glow.
+CAMERA: medium
+
+SCENE 93 — output Bild 93.png
+SCENE: Cutaway diagram style illustration of bright blue rays striking a stick figure head while a moon icon is pushed away.
+CAMERA: cutaway
+
+SCENE 94 — output Bild 94.png
+SCENE: Close-up of a bedside clock showing midnight while the red-scarf stick figure yawns heavily in bright lamp light.
+CAMERA: close-up
+MAIN CHARACTER: the channel's recurring guide: a curious, expressive stick figure who always wears a small red scarf
+
+SCENE 95 — output Bild 95.png
+SCENE: The red-scarf stick figure jolts upright in shock as a loud vibrating alarm bell clangs wildly beside the pillow.
+CAMERA: medium
+MAIN CHARACTER: the channel's recurring guide: a curious, expressive stick figure who always wears a small red scarf
+
+SCENE 96 — output Bild 96.png
+SCENE: The red-scarf stick figure relaxes calmly in soft dim evening light with a warm mug and a closed book nearby.
+CAMERA: medium
+MAIN CHARACTER: the channel's recurring guide: a curious, expressive stick figure who always wears a small red scarf
+
+SCENE 97 — output Bild 97.png
+SCENE: Close-up of the red-scarf stick figure glancing calmly at an analog nightstand clock pointing right at three o clock.
+CAMERA: close-up
+MAIN CHARACTER: the channel's recurring guide: a curious, expressive stick figure who always wears a small red scarf
+
+SCENE 98 — output Bild 98.png
+SCENE: Medium shot of Laurent Joubert as a 16th-century Renaissance scholar stick figure writing in a thick leather medical folio.
+CAMERA: medium
+
+SCENE 99 — output Bild 99.png
+SCENE: Two historical stick figures sit serenely on a cozy oak bench sharing calm conversation in golden firelight.
+CAMERA: medium
+
+SCENE 100 — output Bild 100.png
+SCENE: Wide warm view of a peaceful silent Renaissance cottage bedroom glowing gently beside faint fireplace embers.
+CAMERA: wide
+
+SCENE 101 — output Bild 101.png
+SCENE: The red-scarf stick figure sits overwhelmed inside a glaringly bright modern room surrounded by ticking alarm clocks.
+CAMERA: medium
+MAIN CHARACTER: the channel's recurring guide: a curious, expressive stick figure who always wears a small red scarf
+
+SCENE 102 — output Bild 102.png
+SCENE: Extreme close-up of wide stressed stick figure eyes reflecting bright glowing digital clock numbers in the dark.
+CAMERA: close-up
+MAIN CHARACTER: the channel's recurring guide: a curious, expressive stick figure who always wears a small red scarf
+
+SCENE 103 — output Bild 103.png
+SCENE: Cutaway illustration of tight jagged red tension lines buzzing around a worried stick figure brain inside dark night.
+CAMERA: cutaway
+MAIN CHARACTER: the channel's recurring guide: a curious, expressive stick figure who always wears a small red scarf
+
+SCENE 104 — output Bild 104.png
+SCENE: Two stick figures lean curiously over a seasonal wheel contrasting snowy winter branches against sunny golden summer fields.
+CAMERA: medium
+
+SCENE 105 — output Bild 105.png
+SCENE: Wide summer twilight scene showing a warm golden horizon just after nine PM while crickets chirp near wooden huts.
+CAMERA: wide
+
+SCENE 106 — output Bild 106.png
+SCENE: Split horizontal chart diagram comparing a long wide starry indigo winter-night rectangle bar on top with a short narrow starry indigo summer-night rectangle bar below, framed cleanly by tiny sun icons at the ends and a simple stick figure pointing calmly.
+CAMERA: split
+
+SCENE 107 — output Bild 107.png
+SCENE: A stick figure sleeps straight through a bright warm early summer dawn pouring gently through open cottage shutters.
+CAMERA: medium
+
+SCENE 108 — output Bild 108.png
+SCENE: Wide snowy winter landscape where quiet cottages rest beneath an endless starry indigo dome without streetlights.
+CAMERA: wide
+
+SCENE 109 — output Bild 109.png
+SCENE: The red-scarf stick figure stands beside a huge illustrated balance scale weighing dark night hours against light.
+CAMERA: medium
+MAIN CHARACTER: the channel's recurring guide: a curious, expressive stick figure who always wears a small red scarf
+
+SCENE 110 — output Bild 110.png
+SCENE: Clean cutaway illustration showing two balanced blue sleep arches framing a calm golden midnight pause window.
+CAMERA: cutaway
+
+SCENE 111 — output Bild 111.png
+SCENE: Medium shot of the red-scarf stick figure pointing calmly across three glowing painted wall panels representing the phases.
+CAMERA: medium
+MAIN CHARACTER: the channel's recurring guide: a curious, expressive stick figure who always wears a small red scarf
+
+SCENE 112 — output Bild 112.png
+SCENE: The red-scarf stick figure gently places a smartphone face-down inside a drawer before climbing peacefully into bed.
+CAMERA: medium
+MAIN CHARACTER: the channel's recurring guide: a curious, expressive stick figure who always wears a small red scarf
+
+SCENE 113 — output Bild 113.png
+SCENE: Close-up of the red-scarf stick figure waking up calmly in a quiet dark bedroom at three AM, smiling faintly.
+CAMERA: close-up
+MAIN CHARACTER: the channel's recurring guide: a curious, expressive stick figure who always wears a small red scarf
+
+SCENE 114 — output Bild 114.png
+SCENE: Medium wide shot of silver moonlight streaming peacefully across a quiet modern bed while the street outside sleeps.
+CAMERA: wide
+
+SCENE 115 — output Bild 115.png
+SCENE: Close-up of the stick figure’s round hand resting calmly on the blanket while the phone remains untouched nearby.
+CAMERA: close-up
+MAIN CHARACTER: the channel's recurring guide: a curious, expressive stick figure who always wears a small red scarf
+
+SCENE 116 — output Bild 116.png
+SCENE: Close-up of the red-scarf stick figure smiling warmly and peacefully under a cozy dark blanket.
+CAMERA: close-up
+MAIN CHARACTER: the channel's recurring guide: a curious, expressive stick figure who always wears a small red scarf
+
+SCENE 117 — output Bild 117.png
+SCENE: The red-scarf stick figure closes both eyes contentedly and drifts calmly back to sleep until soft morning sunlight.
+CAMERA: medium
+MAIN CHARACTER: the channel's recurring guide: a curious, expressive stick figure who always wears a small red scarf
+
+SCENE 118 — output Bild 118.png
+SCENE: Wide warm closing shot of gentle golden sunrise entering the cozy room as the red-scarf stick figure sleeps soundly.
+CAMERA: wide
+MAIN CHARACTER: the channel's recurring guide: a curious, expressive stick figure who always wears a small red scarf
+
+
+MANDATORY VISUAL QUALITY CHECK after EACH batch: visually examine actual output files for adherence to the narrative, stick people/hands, historical location/era, legibility at mobile size, missing text/garbled writing, consistent scarves, visual diversity and no production annotations. Repair only failed or missing specific scene images and reinspect. Do not claim to have reviewed actual pixels if you only have written descriptions.
+
+FINAL INTEGRITY: 118 actual, unique, sequential video frames named Bild 01.png–Bild 118.png, 16:9, no gaps; plus one separately named thumbnail-source.png. Character sheet and losing cover candidates are not video frames. If ZIP export really works, create one genuine downloadable ZIP with correct files; otherwise provide actual per-image downloads. Never pretend to have created files or URLs. Do not generate the MP4 or audio. Report actual completion and first missing scene if generation is interrupted.

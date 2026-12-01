@@ -2,7 +2,7 @@ import { runGeneration, getFlowState } from "/Users/arman/flow-mcp/dist/flow.js"
 import { getFlowPage } from "/Users/arman/flow-mcp/dist/chrome.js";
 import { existsSync, readFileSync, rmSync, mkdirSync } from "node:fs";
 import { execSync } from "node:child_process";
-import { join, resolve } from "node:path";
+import { extname, join, resolve } from "node:path";
 
 function parseArgs(argv) {
   const args = {};
@@ -46,21 +46,30 @@ const defaultRefs = [
   join(projectRoot, "00-bildprompts", "thumbnail-source.png")
 ].filter((p) => existsSync(p));
 
-const assetReferences = args.refs
+let activeAssetReferences = args.refs
   ? String(args.refs).split(",").map((s) => s.trim()).filter(Boolean)
   : defaultRefs;
+
+// Respect Visual Policy: for v8 pipelines, sceneOrCoverReferenceForbidden uses hauptfigur.png only unless --refs given
+if (!args.refs && meta.imageDensityPolicy?.sceneOrCoverReferenceForbidden) {
+  const sheet = join(projectRoot, "00-bildprompts", "hauptfigur.png");
+  activeAssetReferences = existsSync(sheet) ? [sheet] : [];
+}
 
 mkdirSync(imagesDir, { recursive: true });
 mkdirSync(tempDownloadDir, { recursive: true });
 
+const targetProjectId = projectUrl?.match(/\/project\/([0-9a-f-]+)/i)?.[1] ?? null;
+
 async function ensureProjectOpen() {
   if (!projectUrl) return;
   const state = await getFlowState();
-  if (!state.inProject || !state.url.includes("/project/")) {
-    console.log("Re-opening project in Flow...", projectUrl);
+  const matchesTarget = targetProjectId ? state.url.includes(targetProjectId) : state.url.includes("/project/");
+  if (!state.inProject || !matchesTarget) {
+    console.log("Opening target project in Flow...", projectUrl);
     const page = await getFlowPage();
-    await page.goto(projectUrl, { waitUntil: "domcontentloaded" });
-    await page.waitForTimeout(3000);
+    await page.goto(`${projectUrl}${projectUrl.includes("?") ? "&" : "?"}hl=en`, { waitUntil: "domcontentloaded" });
+    await page.waitForTimeout(3500);
   }
 }
 
@@ -91,14 +100,14 @@ async function generateSceneWithRetry(num) {
       await ensureProjectOpen();
 
       const job = {
-        id: `scene-${pad}-run`,
+        id: `scene-${pad}-run-${attempt}`,
         status: "queued",
         params: {
           prompt: promptText,
           type: "image",
           max_credits: 25,
           aspect_ratio: aspectRatio,
-          reference_images: assetReferences,
+          reference_images: activeAssetReferences,
           output_dir: tempDownloadDir,
           file_stem: fileStem
         },
@@ -110,6 +119,11 @@ async function generateSceneWithRetry(num) {
       if (!results || results.length === 0) {
         throw new Error(`No output file returned for Bild ${pad}`);
       }
+
+      // Reuse uploaded local reference as in-project Flow asset for subsequent scenes
+      activeAssetReferences = activeAssetReferences.map((ref, idx) =>
+        ref.startsWith("asset:") ? ref : `asset:fm-${job.id}-ref${idx + 1}${extname(ref).toLowerCase()}`
+      );
 
       const downloadedFile = results[0];
       console.log(`Downloaded: ${downloadedFile}`);
@@ -136,7 +150,7 @@ async function generateSceneWithRetry(num) {
 }
 
 async function main() {
-  console.log(`Starting scene generation ${startScene}..${endScene} (${aspectRatio}) using refs:`, assetReferences);
+  console.log(`Starting scene generation ${startScene}..${endScene} (${aspectRatio}) using refs:`, activeAssetReferences);
   let successCount = 0;
   let failCount = 0;
 
@@ -153,7 +167,7 @@ async function main() {
   console.log(`\n========================================`);
   console.log(`FINISHED: ${successCount} succeeded, ${failCount} failed.`);
   console.log(`========================================`);
-  if (failCount > 0) process.exit(1);
+  process.exit(failCount > 0 ? 1 : 0);
 }
 
 main().catch((err) => {

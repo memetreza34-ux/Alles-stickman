@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 2,
+  "createdAt": "2026-12-01T18:23:40.426Z",
+  "videoFile": "03-export/FINAL_VIDEO.mp4",
+  "thumbnailFile": "03-export/THUMBNAIL.png",
+  "uploadMetadataFile": "03-export/YOUTUBE_UPLOAD.txt",
+  "subtitlesFile": "03-export/SUBTITLES.srt",
+  "timedScriptFile": "03-export/TIMED_SCRIPT.txt",
+  "subtitleSource": "99-technik/whisper/YOUTUBE_AUDIO_OPTIMIZED.json",
+  "subtitleSegments": 118,
+  "youtubeTitle": "Warum schliefen Menschen früher in zwei Etappen?",
+  "youtubeDescriptionPresent": true,
+  "youtubeTagCount": 10,
+  "youtubeHashtags": [
+    "#AllesStickman",
+    "#Geschichte",
+    "#Schlaf",
+    "#Wissen"
+  ],
+  "thumbnailSource": "00-bildprompts/thumbnail-source.png",
+  "coverSha256": "dba5569500b923b612f22fc9b7968e071e04de60548ecc7d34093404aa97d6f9",
+  "thumbnailSha256": "6a8a054b499712e6901bb9526e6925a8cf29d026e2fe3ea70ccaca4ca6fed0fd",
+  "thumbnailHeadline": "ZWEIMAL PRO NACHT",
+  "thumbnailIdenticalToCover": false
+}

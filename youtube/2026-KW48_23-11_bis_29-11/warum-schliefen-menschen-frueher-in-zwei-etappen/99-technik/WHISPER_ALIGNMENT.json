@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "createdAt": "2026-11-30T17:46:22.069Z",
+  "model": "small",
+  "language": "de",
+  "audioFingerprintSha256": "a089817c0e86bcb282679ae303279aad2eba8322b55e0f00ad300cef6e66ed70",
+  "wordCount": 1187,
+  "matchedImages": 118,
+  "totalImages": 118,
+  "misses": [],
+  "passed": true
+}

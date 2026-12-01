@@ -23,6 +23,13 @@
       "reviewedAt": "2026-11-22T05:26:43.513Z",
       "findings": 2,
       "appliedLessons": 1
+    },
+    {
+      "videoId": "2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen",
+      "title": "Warum schliefen Menschen früher in zwei Etappen?",
+      "reviewedAt": "2026-12-01T18:25:58.687Z",
+      "findings": 2,
+      "appliedLessons": 0
     }
   ],
   "appliedLessons": [
@@ -174,6 +181,22 @@
       "verificationPlan": "CTR der ersten 7 Tage gegen KW42 vergleichen.",
       "sourceVideoId": "2026-KW42_12-10_bis_18-10_wie-fanden-menschen-ohne-gps-ihren-weg",
       "recordedAt": "2026-10-18T08:47:44.529Z"
+    },
+    {
+      "status": "EXPERIMENT",
+      "findingIndex": 0,
+      "rule": "Vor jedem Flow-Batch pruefen, dass Port 9333 frei ist, ab 90 Kacheln ein frisches Projekt anlegen und alle PNGs auf Kontaktboegen gegen SCENE_VISUALS pruefen.",
+      "verificationPlan": "Beim naechsten Video alle erzeugten Bilder als 5x5-Kontaktboegen gegen SCENE_VISUALS abgleichen und 0 Fremdmotive oder Duplikate im Endrender messen.",
+      "sourceVideoId": "2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen",
+      "recordedAt": "2026-12-01T18:25:58.687Z"
+    },
+    {
+      "status": "EXPERIMENT",
+      "findingIndex": 1,
+      "rule": "In englischen Diagramm-Prompts mehrdeutige Begriffe wie \"bar\" immer als \"horizontal chart rectangle bar\" praezisieren.",
+      "verificationPlan": "Beim naechsten Video vor dem Flow-Start alle Chart-Prompts auf mehrdeutige Nomen pruefen und 0 Fehlinterpretationen beim Erstlauf erreichen.",
+      "sourceVideoId": "2026-KW48_23-11_bis_29-11_warum-schliefen-menschen-frueher-in-zwei-etappen",
+      "recordedAt": "2026-12-01T18:25:58.687Z"
     }
   ]
 }
